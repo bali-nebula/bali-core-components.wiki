@@ -2,5 +2,5 @@
 
 ### Meta Types
 The following UML class diagram shows a high-level view of the meta types.
-![Types](docs/images/Types.png)
+![Types](docs/images/Types.jpg)
 

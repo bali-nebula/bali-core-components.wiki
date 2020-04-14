@@ -6,7 +6,7 @@ value. And although the value of an element cannot be changed, many elements pro
 operate on one or more elements to produce a new element.
 
 The following UML class diagram shows a high-level view of the elemental component types.
-![Elements](docs/images/Elements.png)
+![Elements](docs/images/Elements.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.
 

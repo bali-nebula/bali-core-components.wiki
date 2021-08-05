@@ -76,7 +76,7 @@ a probability of one. The probability type becomes the boolean type when it is p
 
 #### Break Clause
 A _break clause_ is one possible type of main clause that makes up a statement. This clause causes the
-current containing loop to terminate. Execution then continues with the next statement following the loop
+current loop to terminate. Execution then continues with the next statement following the loop
 statement.
 
 #### Bytecode
@@ -192,14 +192,29 @@ contexts are kept on a context stack within a task. The context on top of the st
 processed.
 
 #### Continue Clause
+A _continue clause_ is one possible type of main clause that makes up a statement. This clause causes the
+the execution of the current loop to continue with the next evaluation of the loop condition.
 
 #### Contract
+A _contract_ is a digitally signed document that is stored in the Bali Nebula™. It is a binding contract with
+an account whose signature can be validated by any process that accesses the contract. Because each contract
+is digitally signed it cannot be modified or deleted at a later time. A new version of the document within a
+contract may be "checked out" from the Bali Nebula™ and modified at will.
 
 #### Controller
+A _controller_ is an instance of a utility class that manages the state of a process. The possible states are
+defined using a state machine and the controller restricts the transitions between states to only those allowed
+by the state machine.
 
-#### Credential
+#### Credentials
+_Credentials_ consist of a contract that can be used to authenticate a client with remote process. The remote
+process generates a random "salt" tag and asks the client to digitally sign it. The remote process can then
+validate the signed credentials using the client's public certificate.
 
 #### Criteria
+A _criteria_ is an expression in a control statement that determines which of a set of code blocks will be
+executed. The desired code block will selected based on whether or not the option pattern for that code block
+matches the specified criteria.
 
 #### Decoder
 

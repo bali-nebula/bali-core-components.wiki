@@ -81,6 +81,7 @@ sed -i '' 's/html/HTML/g' ${words}
 grep -r "/bali/interfaces" ${project}/src | cut -f2 -d\' | cut -f4 -d/ | awk '{print tolower($0)}' | sort -u >> ${words}
 
 # singularize the plurals
+sed -i '' 's/indices/index/g' ${words}
 sed -i '' 's/ss$/XX/g' ${words}
 sed -i '' 's/s$//g' ${words}
 sed -i '' 's/XX$/ss/g' ${words}

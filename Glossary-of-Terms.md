@@ -1,9 +1,9 @@
 ### Contents
  * [A-C](#Abstraction)
  * [D-H](#Decoder)
- * [I-N](#If-Clause)
- * [O-R](#Operand)
- * [S-Z](#Save-Clause)
+ * [I-N](#Index)
+ * [O-R](#Option)
+ * [S-Z](#Scalable)
 
 #### Abstraction
 An _abstraction_ is an abstract class which cannot be instantiated, but which defines methods that are inherited
@@ -21,7 +21,7 @@ to buy the digital tokens that are used to pay for processing time and resources
 
 #### Angle
 An _angle_ is an elemental component representing the mathematical concept of the same name. An angle
-is limited to the range (-π..π] in radians or equivalently (-180..180] in degrees.
+is limited to the range (`-π..π`] in radians or equivalently (`-180..180`] in degrees.
 
 #### Argument
 An _argument_ is a variable that is passed along when a message is sent to a target component. The value of the
@@ -171,7 +171,7 @@ strings.
 
 #### Discrete
 A component whose type supports the _discrete_ interface is able to return an integer value of itself. This
-is useful when specifying sizes, indices, etc.
+is useful when specifying sizes, indices, counters, etc.
 
 #### document
 
@@ -209,7 +209,7 @@ is useful when specifying sizes, indices, etc.
 
 #### HTML
 
-#### indice
+#### index
 
 #### interface
 

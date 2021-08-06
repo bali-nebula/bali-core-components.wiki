@@ -49,7 +49,7 @@ granularity
 handler
 HSM
 HTML
-indice
+index
 interface
 iterator
 key

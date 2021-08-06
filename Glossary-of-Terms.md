@@ -173,159 +173,159 @@ strings.
 A component whose type supports the _discrete_ interface is able to return an integer value of itself. This
 is useful when specifying sizes, indices, counters, etc.
 
-#### document
+#### Document
 
-#### duplicator
+#### Duplicator
 
-#### duration
+#### Duration
 
-#### element
+#### Element
 
-#### encoding
+#### Encoding
 
-#### enumeration
+#### Enumeration
 
-#### event
+#### Event
 
-#### exception
+#### Exception
 
-#### existence
+#### Existence
 
-#### exportable
+#### Exportable
 
-#### expression
+#### Expression
 
-#### formatter
+#### Formatter
 
-#### function
+#### Function
 
-#### generator
+#### Generator
 
-#### granularity
+#### Granularity
 
-#### handler
+#### Handler
 
 #### HSM
 
 #### HTML
 
-#### index
+#### Index
 
-#### interface
+#### Interface
 
-#### iterator
+#### Iterator
 
-#### key
+#### Key
 
-#### list
+#### List
 
-#### literal
+#### Literal
 
-#### logical
+#### Logical
 
-#### message
+#### Message
 
-#### method
+#### Method
 
-#### moment
+#### Moment
 
-#### name
+#### Name
 
-#### narrative
+#### Narrative
 
-#### notary
+#### Notary
 
-#### note
+#### Note
 
-#### number
+#### Number
 
-#### numerical
+#### Numerical
 
-#### option
+#### Option
 
-#### parameter
+#### Parameter
 
-#### parent
+#### Parent
 
-#### parser
+#### Parser
 
-#### pattern
+#### Pattern
 
-#### percent
+#### Percent
 
-#### permission
+#### Permission
 
-#### primitive
+#### Primitive
 
-#### probability
+#### Probability
 
-#### procedural
+#### Procedural
 
-#### procedure
+#### Procedure
 
-#### protocol
+#### Protocol
 
-#### queue
+#### Queue
 
-#### range
+#### Range
 
-#### recipient
+#### Recipient
 
-#### reference
+#### Reference
 
-#### response
+#### Response
 
-#### result
+#### Result
 
-#### scalable
+#### Scalable
 
-#### sequence
+#### Sequence
 
-#### sequential
+#### Sequential
 
-#### set
+#### Set
 
-#### signature
+#### Signature
 
-#### slot
+#### Slot
 
-#### sortable
+#### Sortable
 
-#### sorter
+#### Sorter
 
-#### source
+#### Source
 
 #### SSM
 
-#### stack
+#### Stack
 
-#### statement
+#### Statement
 
-#### structure
+#### Structure
 
-#### symbol
+#### Symbol
 
-#### tag
+#### Tag
 
-#### template
+#### Template
 
-#### text
+#### Text
 
-#### token
+#### Token
 
-#### tree
+#### Tree
 
-#### type
+#### Type
 
-#### validator
+#### Validator
 
-#### value
+#### Value
 
-#### variable
+#### Variable
 
-#### version
+#### Version
 
-#### visibility
+#### Visibility
 
-#### visitor
+#### Visitor
 

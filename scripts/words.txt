@@ -85,7 +85,6 @@ reflective
 response
 result
 scalable
-sequence
 sequential
 set
 signature
@@ -96,6 +95,7 @@ source
 SSM
 stack
 statement
+string
 structure
 symbol
 tag

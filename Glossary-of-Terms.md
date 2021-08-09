@@ -10,7 +10,7 @@ An _abstraction_ is an abstract class which cannot be instantiated, but which de
 by all concrete subclasses of the abstract class which themselves may be instantiated.
 
 #### Access
-The _access_ enumerated type defines the three possible restrictions on how a variable may be accessed:
+The _access_ enumeration defines the three possible restrictions on how a variable may be accessed:
  * `$readOnly`: the variable can only be read and not updated
  * `$readWrite`: the variable can be read and updated
  * `$writeOnly`: the variable can only be written but not read (useful for passwords).
@@ -39,7 +39,7 @@ are maintained by catalogs. An example of an association would be `$age: 18`.
 #### Attribute
 An _attribute_ of a component is a subcomponent that is referenced by one or more indices. Each index is
 either a key to an association maintained by a catalog or a number in the range [1..size] specifying an
-item in a sequence of that size. An example of an attribute would be `customer[27, $name]` which would
+item in a collection of that size. An example of an attribute would be `customer[27, $name]` which would
 return the name of the 27th customer in a list of customers.
 
 #### Bag
@@ -80,7 +80,9 @@ notary's private key.
 
 #### Chainable
 A component whose type supports the _chainable_ interface can be concatenated with another component of the
-same type. The result is another chainable component of the same type.
+same type. The result is another chainable component of the same type. The _chainable_ interface includes
+the following function:
+ * `concatenation(first: chainable, second: chainable): chainable`
 
 #### Citation
 A _citation_ is a document that is used to cite another document by specifying its unique identifier tag, its
@@ -115,7 +117,10 @@ sections of code.
 A component whose type supports the _comparable_ interface can be compared with any other component regardless
 of type. The components can be checked to see if they are the same component, have the same attributes, or have
 attributes that match a pattern. They can also be compared with respect to ordering while being sorted in a
-sortable collection.
+sortable collection. The _comparable_ interface includes the following methods:
+ * `comparable.comparedTo(that: component): [-1, 0, 1]`
+ * `comparable.isEqualTo(that: component): boolean`
+ * `comparable.isMatchedBy(pattern: component): boolean`
 
 #### Comparator
 A _comparator_ is an instance of a utility class that compares two components using a specific comparison
@@ -132,7 +137,10 @@ meta-information about the component including any parameterization of the compo
 #### Composite
 A component whose type supports the _composite_ interface is constructed of other components. It defines
 methods that allow its subcomponent attributes to be set and retrieved. This interface is supported by
-some collections and some structures but not by any elemental types (by definition).
+some collections and some structures but not by any elemental types (by definition). The _composite_
+interface includes the following methods:
+ * `composite.getAttribute(key: element): component`
+ * `composite.setAttribute(key: element, value: component): none`
 
 #### Condition
 A _condition_ is an expression in a control statement that determines which code block will be executed.
@@ -171,27 +179,73 @@ strings.
 
 #### Discrete
 A component whose type supports the _discrete_ interface is able to return an integer value of itself. This
-is useful when specifying sizes, indices, counters, etc.
+is useful when specifying sizes, indices, counters, etc. The _discrete_ interface includes the following
+method:
+ * `discrete.integer(): integer`
 
 #### Document
+A _document_ is a component (generally a catalog) that can be stored in the Bali Nebula™ as a POSIX compliant
+text document. Most documents are parameterized with a type name, unique tag, and version string. When a
+document is digitally signed it becomes an immutable contract.
 
 #### Duplicator
+A _duplicator_ is an instance of a utility class that can be used to duplicate any component. The duplicate
+component captures the state of the original component in such a way that it won't change even when the
+original component is modified.
 
 #### Duration
+A _duration_ is an elemental component representing a duration of time. The duration may be positive or
+negative and any aspect of it from milliseconds to years may be retrieved as an integer.
 
 #### Element
+The _element_ abstraction defines the interfaces, methods, and generated events that all concrete element
+classes support. It also provides an implementation for the methods that are invariant across all elemental
+classes. Since an element is a primitive type it (by definition) has no subcomponents.
 
 #### Encoding
+The _encoding_ enumeration defines the possible encodings for a binary element:
+ * `$base2`: chosen from the characters in `0..1`
+ * `$base16`: chosen from the characters in `0..9` and `A..F`
+ * `$base32`: chosen from the characters in `0..9`, `A..D`, `F..H`, `J..N`, `P..T` and `V..Z`
+ * `$base64`: chosen from the characters in `0..9`, `A..Z`, `a..z`, `+`, `/` and `=`
 
 #### Enumeration
+An _enumeration_ is an enumerated type with predefined instances of that type. Each instance is a symbol
+element. An attribute with an enumerated type may only be assigned the value of one of the instances of that
+enumerated type.
 
 #### Event
+An _event_ is an aspect type whose instances are catalogs that define the types of events that can be published
+by the type defining the events. Each event type has a unique tag attribute that can be used to subscribe to
+that type of event. A type subscribes to an event type by defining an event handler for the event types that it
+is interested in. When an event of a matching type is published the Bali Nebula™ automatically notifies all
+instances of types that are interested in that event type by sending a notification message with the matching
+event as an argument to each instance. The matching event handler is then executed for each instance.
 
 #### Exception
+An _exception_ is a catalog that captures the attributes associated with an error condition. When something
+goes wrong while the Bali Virtual Machine™ is processing a message, an exception is "thrown" to be handled
+by an exception handler somewhere else in the code. When an exception is successfully handled, the processing
+can continue but when there is no exception handler that can handle the exception, the processing terminates
+with an unhandled exception result.
 
 #### Existence
+The _existence_ enumeration defines the whether or not a type may be instantiated:
+ * `$abstract`: an abstract type **cannot** be instantiated
+ * `$concrete`: a concrete type **can** be instantiated
+
+Each type has an `$existence` parameter that is chosen from the `/bali/enumerations/Existence` enumeration. The
+default value for this parameter is `$concrete`.
 
 #### Exportable
+A component whose type supports the _exportable_ interface can be exported into various text formats including
+HTML and Bali Document Notation™ (BDN), and optionally stored in a POSIX compliant filesystem. An optional
+indentation level specifying how many additional levels each line of the output should be indented in the
+resulting text. A URI for a style sheet must be specified when exporting HTML. The _exportable_ interface
+includes the following methods:
+ * `exportable.toBDN(indentation: discrete): text`
+ * `exportable.toDocument(): text`
+ * `exportable.toHTML(style: reference): text`
 
 #### Expression
 
@@ -273,13 +327,13 @@ is useful when specifying sizes, indices, counters, etc.
 
 #### Reference
 
+#### Reflective
+
 #### Response
 
 #### Result
 
 #### Scalable
-
-#### Sequence
 
 #### Sequential
 
@@ -300,6 +354,8 @@ is useful when specifying sizes, indices, counters, etc.
 #### Stack
 
 #### Statement
+
+#### String
 
 #### Structure
 

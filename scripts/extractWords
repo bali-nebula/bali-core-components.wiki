@@ -76,6 +76,7 @@ for directory in "abstractions" "collections" "structures" "utilities"; do
     ls ${project}/src/${directory}/[A-Z][a-zA-Z0-9]*.js | cut -f7 -d/ | cut -f1 -d\. | awk '{print tolower($0)}' >> ${words}
 done
 sed -i '' 's/html/HTML/g' ${words}
+sed -i '' 's/sequence/string/g' ${words}
 
 # extract the names of the interfaces
 grep -r "/bali/interfaces" ${project}/src | cut -f2 -d\' | cut -f4 -d/ | awk '{print tolower($0)}' | sort -u >> ${words}

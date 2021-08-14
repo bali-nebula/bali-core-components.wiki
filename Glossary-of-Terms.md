@@ -8,6 +8,7 @@
 #### Abstraction
 An _abstraction_ is an abstract class which cannot be instantiated. An abstraction defines the messages and
 functions that must be implemented by all concrete subclasses of the abstract class.
+To view the type definition for an abstraction click [here](docs/images/Types.jpg).
 
 #### Access
 The _access_ enumeration defines the three possible restrictions on how a variable may be accessed:
@@ -31,10 +32,13 @@ that message.
 #### Aspect
 An _aspect_ is a component that has meaning within the definition of a type. Each aspect has a `$description`
 attribute that describes the role that the aspect plays for components of that type.
+To view the type definition for an aspect click [here](docs/images/Aspects.jpg).
 
 #### Association
 An _association_ is a pairing of an elemental key and an associated value which is a component. Associations
 are maintained by catalogs. An example of an association would be `$age: 18`.
+To view the language syntax for an association click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 #### Attribute
 An _attribute_ of a component is a subcomponent that is referenced by one or more indices. Each index is
@@ -57,6 +61,8 @@ to capture binary data like images and videos.
 A _block_ is a tree structure containing the code that defines what should occur when that block is
 executed by a processor within the Bali Virtual Machine™. Blocks are contained within control statements
 and executed conditionally.
+To view the language syntax for a block click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
 #### Boolean
 A _boolean_ is an elemental pseudo-type consisting of the values `false` and `true`. These values actually
@@ -67,6 +73,8 @@ a probability of one. The probability type becomes the boolean type when it is p
 #### Catalog
 A _catalog_ is a collection type that maintains a list of associations between key elements and their
 associated component values. The associations within each catalog are sortable.
+To view the language syntax for a catalog click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 #### Certificate
 A _certificate_ is a document that captures the information associated with a digital notary's public key.
@@ -76,7 +84,7 @@ notary's private key.
 #### Chainable
 Two components whose type implements the _chainable_ function library can be concatenated together.  The
 result is another chainable component of the same type.
-To view the functions defined by the _chainable_ library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the chainable library click [here](docs/images/Libraries.jpg).
 
 #### Citation
 A _citation_ is a document that is used to cite another document by specifying its unique identifier tag, its
@@ -89,28 +97,35 @@ A _class_ is a type which can be instantiated. It defines the libraries, interfa
 and generated events that an instance of the class supports. It also defines event handlers for the types
 of events that instances of the class are interested in. Since a class is a type, it also supports the same
 aspects that all types do.
+To view the type definition for a class click [here](docs/images/Types.jpg).
 
 #### Code
 _Code_ is a tree structure containing the list of statements that define what the Bali Virtual Machine™ should
 do when the code is executed by one or more processors. Code is usually contained within either a procedure or
 a statement block. However, it may also appear within a text component. In either case, it appears within matching curly brackets (e.g. `{` and `}`).
+To view the language syntax for code click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 #### Collection
 The _collection_ abstraction defines the libraries, interfaces, attributes, methods, and generated events
 that all concrete collection classes support. It also provides the method implementations that are invariant
 across all collection classes. The messages in the interfaces focus on the management of a group of items that
 are contained in the collection. Each item is a component.
+To view the language syntax for a collection click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 #### Comment
 A _comment_ is a type of statement that is used for documentation purposes only. It is ignored by the compiler
 and the Bali Virtual Machine™. Comments can either be a single-line comment prefixed with `-- `, or a multi-line
 comment bracketed with `/*` and `*/`. Multi-line comments can be nested allowing easy commenting out of large
 sections of code.
+To view the language syntax for a comment click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
 #### Comparable
 Two components whose type implements the _comparable_ function library can be compared with each another in
 various ways. This is useful when ordering components during the sorting process.
-To view the functions defined by the _comparable_ library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the comparable library click [here](docs/images/Libraries.jpg).
 
 #### Comparator
 A _comparator_ is an instance of a utility class that compares two components using a specific comparison
@@ -123,14 +138,12 @@ Every type in the Bali Nebula™ ecosystem inherits directly or indirectly from 
 This abstraction defines the interfaces and methods that all components must support. It also provides an
 implementation for the methods that are invariant across types. The interfaces and methods focus on the
 meta-information about the component including any parameterization of the component.
+To view the language syntax for a component click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 #### Composite
-A component whose type supports the _composite_ interface is constructed of other components. It defines
-methods that allow its subcomponent attributes to be set and retrieved. This interface is supported by
-some collections and some structures but not by any elemental types (by definition). The _composite_
-interface includes the following methods:
- * `composite.getAttribute(key: element): component`
- * `composite.setAttribute(key: element, value: component): none`
+A component whose type implements the _composite_ interface is constructed of other components.
+To view the messages supported by the composite interface click [here](docs/images/Interfaces.jpg).
 
 #### Condition
 A _condition_ is an expression in a control statement that determines which code block will be executed.
@@ -140,7 +153,7 @@ value to a boolean value.
 #### Continuous
 A component whose type implements the _continuous_ function library has a value which can be converted into a
 real number value.
-To view the functions defined by the _continuous_ library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the continuous library click [here](docs/images/Libraries.jpg).
 
 #### Contract
 A _contract_ is a digitally signed document that is stored in the Bali Nebula™. It is a binding contract with
@@ -161,7 +174,7 @@ matches the specified criteria.
 #### Discrete
 A component whose type implements the _discrete_ function library has a value which can be converted into a
 integer number value. This is useful when specifying sizes, indices, counters, etc.
-To view the functions defined by the _discrete_ library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the discrete library click [here](docs/images/Libraries.jpg).
 
 #### Document
 A _document_ is a component (generally a catalog) that can be stored in the Bali Nebula™ as a POSIX compliant
@@ -176,6 +189,8 @@ negative and any aspect of it from milliseconds to years may be retrieved as an 
 The _element_ abstraction defines the interfaces, methods, and generated events that all concrete element
 classes support. It also provides an implementation for the methods that are invariant across all elemental
 classes. Since an element is a primitive type it (by definition) has no subcomponents.
+To view the language syntax for an element click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements).
 
 #### Encoding
 The _encoding_ enumeration defines the possible encodings for a binary element:
@@ -188,6 +203,7 @@ The _encoding_ enumeration defines the possible encodings for a binary element:
 An _enumeration_ is an enumerated type with predefined instances of that type. Each instance is a symbol
 element. An attribute with an enumerated type may only be assigned the value of one of the instances of that
 enumerated type.
+To view the type definition for an enumeration click [here](docs/images/Types.jpg).
 
 #### Event
 An _event_ is an aspect type whose instances are catalogs that define the types of events that can be published
@@ -215,9 +231,13 @@ default value for this parameter is `$concrete`.
 #### Exportable
 A component whose type implements the _exportable_ function library can be exported in various formats including
 Bali Document Notation™ (BDN) and hypertext markup language (HTML).
-To view the functions defined by the _exportable_ library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the exportable library click [here](docs/images/Libraries.jpg).
 
 #### Expression
+An _expression_ is part of a statement that results in a value that is used by the Bali Virtual Machine™ when
+evaluating the statement. Expressions may be recursive and fairly complex.
+To view the language syntax for an expression click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
 
 #### Function
 
@@ -232,16 +252,20 @@ To view the functions defined by the _exportable_ library click [here](docs/imag
 #### Index
 
 #### Interface
+To view the type definition for an interface click [here](docs/images/Types.jpg).
 
 #### Iterator
 
 #### Key
 
+#### Library
+To view the type definition for a library click [here](docs/images/Types.jpg).
+
 #### List
 
 #### Logical
 A component whose type implements the _logical_ function library supports boolean logic.
-To view the functions defined by the _logical_ library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the logical library click [here](docs/images/Libraries.jpg).
 
 #### Message
 
@@ -262,7 +286,7 @@ To view the functions defined by the _logical_ library click [here](docs/images/
 #### Numerical
 A component whose type implements the _numerical_ function library extends the set of scalable
 functions to include conjugation, multiplication, division, and exponentiation.
-To view the functions defined by the _numerical_ library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the numerical library click [here](docs/images/Libraries.jpg).
 
 #### Option
 
@@ -277,6 +301,7 @@ To view the functions defined by the _numerical_ library click [here](docs/image
 #### Permission
 
 #### Primitive
+To view the type definition for a primitive click [here](docs/images/Types.jpg).
 
 #### Probability
 
@@ -295,6 +320,8 @@ To view the functions defined by the _numerical_ library click [here](docs/image
 #### Reference
 
 #### Reflective
+A component whose type implements the _reflective_ interface is able to look at its own type information.
+To view the messages supported by the reflective interface click [here](docs/images/Interfaces.jpg).
 
 #### Response
 
@@ -303,18 +330,12 @@ To view the functions defined by the _numerical_ library click [here](docs/image
 #### Scalable
 A component whose type implements the _scalable_ function library supports a limited set of numerical
 functions including inversion, addition, subtraction, and multiplication by a factor.
-To view the functions defined by the _scalable_ library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the scalable library click [here](docs/images/Libraries.jpg).
 
 #### Sequential
-A component whose type supports the _sequential_ interface consists of a sequence of items that have a
+A component whose type implements the _sequential_ interface consists of a sequence of items that have a
 consistent, though possibly random, order.
-The _sequential_ interface includes the following methods:
- * `sequential.getIndex(item: component): integer`
- * `sequential.getItem(index: integer): component`
- * `sequential.getItems(range: range): sequential`
- * `sequential.getIterator(): iterator`
- * `sequential.getSize(): integer`
- * `sequential.isEmpty(): boolean`
+To view the messages supported by the sequential interface click [here](docs/images/Interfaces.jpg).
 
 #### Set
 
@@ -323,6 +344,9 @@ The _sequential_ interface includes the following methods:
 #### Slot
 
 #### Sortable
+A component whose type implements the _sortable_ interface is a sequence whose items may be sorted using
+either the default "natural" ordering or using a custom comparable.
+To view the messages supported by the sortable interface click [here](docs/images/Interfaces.jpg).
 
 #### Source
 
@@ -335,6 +359,7 @@ The _sequential_ interface includes the following methods:
 #### String
 
 #### Structure
+To view the type definition for a structure click [here](docs/images/Types.jpg).
 
 #### Symbol
 

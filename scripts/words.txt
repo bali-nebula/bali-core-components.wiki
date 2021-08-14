@@ -47,6 +47,7 @@ index
 interface
 iterator
 key
+library
 list
 logical
 message

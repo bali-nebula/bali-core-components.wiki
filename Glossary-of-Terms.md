@@ -73,8 +73,8 @@ a probability of one. The probability type becomes the boolean type when it is p
 `($granularity: $boolean)`. 
 
 #### Catalog
-A _catalog_ is a collection type that maintains a list of associations between key elements and their
-associated component values. The associations within each catalog are sortable.
+A _catalog_ is a collection type that maintains a sequence of associations between key elements and their
+associated component values. The associations within each catalog may be sorted or reordered.
 To view the language syntax for a catalog click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
@@ -246,32 +246,67 @@ To view the language syntax for an expression click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
 
 #### Function
+A _function_ is a type of expression that takes a sequence of parameters and returns a new component as its
+result. The Bali Virtual Machine™ implements a set of intrinsic functions which are called when a function
+is encountered in an expression.
 To view the language syntax for a function within an expression click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
 
 #### Granularity
+The _granularity_ enumeration defines the how granular a probability is.
+ * `$boolean`: a boolean probability can only have values `false` (`0`) and `true` (`1`)
+ * `$continuous`: a continuous probability can have any **real** value in the range `0..1`
+
+Each probability has a `$granularity` parameter that is chosen from the `/bali/enumerations/Granularity`
+enumeration. The default value for this parameter is `$continuous`.
 
 #### Handler
+A _handler_ defines the code that should be automatically executed by the Bali Virtual Machine™ when something
+of interest occurs. An exception handler is a code block that is executed when an exception matching the handler
+criteria is thrown. An event handler is a procedure containing code that is executed when an event of interest
+was published by another process. Handlers are defined as part of a type definition.
 
 #### HSM
+A _hardware security module_ (HSM) is a physically separate and secure module that is used for performing
+security related operations in a way that cannot be tampered with. It can be used for digitally signing or
+encrypting a document.
 
 #### HTML
+_HyperText Markup Language_ (HTML) is the format used by most web sites for capturing web content. A browser
+turns an HTML document into a graphical representation which is displayed to the user. Every document within
+the Bali Nebula™ can be transformed into its corresponding HTML format.
 
 #### Index
+An _index_ or list of _indices_ is used to traverse a composite structure to retrieve or set a specific
+attribute within that structure. An index may be any type of element.
 To view the language syntax for indices click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
 
 #### Interface
+An _interface_ is a document that defines a set of messages that one or more types support as well as
+the types of events that may be published by instances of those types. For each message the interface
+defines the symbol for the message and the parameters that are expected to be passed with each instance
+of the message.
 To view the type definition for an interface click [here](docs/images/Types.jpg).
 
 #### Iterator
+An _iterator_ is a component that can be used to iterate through a sequence of items. The iterator is not
+allowed to modify the sequence over which it is iterating.
+To view the type definition for an iterator click [here](docs/images/Components.jpg).
 
 #### Key
+A _key_ is an element that is part of an association. It is associated with a value that can be any component.
+The key is often used to lookup the associated value in a catalog.
 
 #### Library
+A _library_ is a document that defines a set of functions that one or more types support.  For each function
+the library defines the symbol for the function and the parameters that are expected to be passed on each
+call to the function.
 To view the type definition for a library click [here](docs/images/Types.jpg).
 
 #### List
+A _list_ is a collection type that maintains a sequence of items, each item being a component.
+The items within each list may be sorted or reordered.
 To view the language syntax for a list click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
@@ -373,6 +408,8 @@ To view the messages supported by the sortable interface click [here](docs/image
 #### Stack
 
 #### Statement
+To view the language syntax for a statement click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
 #### String
 
@@ -394,6 +431,8 @@ To view the type definition for a structure click [here](docs/images/Types.jpg).
 #### Type
 
 #### Value
+To view the language syntax for a value click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 #### Variable
 

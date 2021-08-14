@@ -1,6 +1,7 @@
 #!/bin/bash
 
 words=scripts/words.txt
+terms=scripts/terms.txt
 
 # seed the file with the meta-type concepts
 cat << EOF > ${words}
@@ -36,8 +37,8 @@ signature
 key
 certificate
 credential
-SSM
-HSM
+ssm
+hsm
 EOF
 
 # add the document repository concepts
@@ -75,7 +76,6 @@ sed -i '' '/^[a-z]*Clause/d' ${words}
 for directory in "abstractions" "collections" "structures" "utilities"; do
     ls ${project}/src/${directory}/[A-Z][a-zA-Z0-9]*.js | cut -f7 -d/ | cut -f1 -d\. | awk '{print tolower($0)}' >> ${words}
 done
-sed -i '' 's/html/HTML/g' ${words}
 sed -i '' 's/sequence/string/g' ${words}
 
 # extract the names of the interfaces
@@ -90,3 +90,7 @@ sed -i '' 's/credential/credentials/g' ${words}
 
 # sort the resulting list of words
 sort -u -f -o ${words} ${words}
+
+# extract terms from glossary
+grep "^#### " Glossary-of-Terms.md | cut -f2 -d" " | awk '{print tolower($0)}' > ${terms}
+

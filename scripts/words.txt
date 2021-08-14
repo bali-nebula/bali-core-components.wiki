@@ -47,8 +47,8 @@ function
 generator
 granularity
 handler
-HSM
-HTML
+hsm
+html
 index
 interface
 iterator
@@ -92,7 +92,7 @@ slot
 sortable
 sorter
 source
-SSM
+ssm
 stack
 statement
 string

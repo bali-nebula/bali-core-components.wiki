@@ -14,6 +14,7 @@ collection
 comparator
 enumeration
 interface
+numerical
 primitive
 aspect
 event
@@ -82,12 +83,14 @@ sed -i '' 's/sequence/string/g' ${words}
 
 # extract the names of the interfaces
 grep -r "/bali/interfaces" ${project}/src | cut -f2 -d\' | cut -f4 -d/ | awk '{print tolower($0)}' | sort -u >> ${words}
+sed -i '' '/^literal/d' ${words}
 
 # singularize the plurals
 sed -i '' 's/indices/index/g' ${words}
 sed -i '' 's/ss$/XX/g' ${words}
 sed -i '' 's/s$//g' ${words}
 sed -i '' 's/XX$/ss/g' ${words}
+sed -i '' 's/continuou/continuous/g' ${words}
 sed -i '' 's/credential/credentials/g' ${words}
 
 # sort the resulting list of words

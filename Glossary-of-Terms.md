@@ -74,10 +74,9 @@ It can be used to validate the authenticity of a contract that was digitally sig
 notary's private key.
 
 #### Chainable
-A component whose type supports the _chainable_ interface can be concatenated with another component of the
-same type. The result is another chainable component of the same type. The _chainable_ interface is required
-by the following function:
- * `concatenation(first: chainable, second: chainable): chainable`
+Two components whose type implements the _chainable_ function library can be concatenated together.  The
+result is another chainable component of the same type.
+To view the functions defined by the _chainable_ library click [here](docs/images/Libraries.jpg).
 
 #### Citation
 A _citation_ is a document that is used to cite another document by specifying its unique identifier tag, its
@@ -86,10 +85,10 @@ is changed, the digital digest won't match the changed version. This ensures tha
 messed with either intentionally or accidentally.
 
 #### Class
-A _class_ is a type which can be instantiated. It defines the interfaces, attributes, methods, and generated
-events that an instance of the class supports. It also defines event handlers for the types of events that
-instances of the class are interested in. Since a class is a type, it also supports the same aspects that
-all types do.
+A _class_ is a type which can be instantiated. It defines the libraries, interfaces, attributes, methods,
+and generated events that an instance of the class supports. It also defines event handlers for the types
+of events that instances of the class are interested in. Since a class is a type, it also supports the same
+aspects that all types do.
 
 #### Code
 _Code_ is a tree structure containing the list of statements that define what the Bali Virtual Machine™ should
@@ -97,9 +96,9 @@ do when the code is executed by one or more processors. Code is usually containe
 a statement block. However, it may also appear within a text component. In either case, it appears within matching curly brackets (e.g. `{` and `}`).
 
 #### Collection
-The _collection_ abstraction defines the interfaces, attributes, methods, and generated events that all
-concrete collection classes support. It also provides an implementation for the methods that are invariant
-across all collection classes. The interfaces and methods focus on the management of a group of items that
+The _collection_ abstraction defines the libraries, interfaces, attributes, methods, and generated events
+that all concrete collection classes support. It also provides the method implementations that are invariant
+across all collection classes. The messages in the interfaces focus on the management of a group of items that
 are contained in the collection. Each item is a component.
 
 #### Comment
@@ -109,13 +108,9 @@ comment bracketed with `/*` and `*/`. Multi-line comments can be nested allowing
 sections of code.
 
 #### Comparable
-A component whose type supports the _comparable_ interface can be compared with any other component regardless
-of type. The components can be checked to see if they are the same component, have the same attributes, or have
-attributes that match a pattern. They can also be compared with respect to ordering while being sorted in a
-sortable collection. The _comparable_ interface includes the following methods:
- * `comparable.comparedTo(that: component): [-1, 0, 1]`
- * `comparable.isEqualTo(that: component): boolean`
- * `comparable.isMatchedBy(pattern: component): boolean`
+Two components whose type implements the _comparable_ function library can be compared with each another in
+various ways. This is useful when ordering components during the sorting process.
+To view the functions defined by the _comparable_ library click [here](docs/images/Libraries.jpg).
 
 #### Comparator
 A _comparator_ is an instance of a utility class that compares two components using a specific comparison
@@ -142,6 +137,11 @@ A _condition_ is an expression in a control statement that determines which code
 The value of the condition will be a boolean. All component types support a method that resolves their
 value to a boolean value.
 
+#### Continuous
+A component whose type implements the _continuous_ function library has a value which can be converted into a
+real number value.
+To view the functions defined by the _continuous_ library click [here](docs/images/Libraries.jpg).
+
 #### Contract
 A _contract_ is a digitally signed document that is stored in the Bali Nebula™. It is a binding contract with
 an account whose signature can be validated by any process that accesses the contract. Because each contract
@@ -159,10 +159,9 @@ executed. The desired code block will selected based on whether or not the optio
 matches the specified criteria.
 
 #### Discrete
-A component whose type supports the _discrete_ interface is able to return an integer value of itself. This
-is useful when specifying sizes, indices, counters, etc. The _discrete_ interface includes the following
-method:
- * `discrete.integer(): integer`
+A component whose type implements the _discrete_ function library has a value which can be converted into a
+integer number value. This is useful when specifying sizes, indices, counters, etc.
+To view the functions defined by the _discrete_ library click [here](docs/images/Libraries.jpg).
 
 #### Document
 A _document_ is a component (generally a catalog) that can be stored in the Bali Nebula™ as a POSIX compliant
@@ -214,14 +213,9 @@ Each type has an `$existence` parameter that is chosen from the `/bali/enumerati
 default value for this parameter is `$concrete`.
 
 #### Exportable
-A component whose type supports the _exportable_ interface can be exported into various text formats including
-HTML and Bali Document Notation™ (BDN), and optionally stored in a POSIX compliant filesystem. An optional
-indentation level specifying how many additional levels each line of the output should be indented in the
-resulting text. A URI for a style sheet must be specified when exporting HTML. The _exportable_ interface
-includes the following methods:
- * `exportable.toBDN(indentation: discrete): text`
- * `exportable.toDocument(): text`
- * `exportable.toHTML(style: reference): text`
+A component whose type implements the _exportable_ function library can be exported in various formats including
+Bali Document Notation™ (BDN) and hypertext markup language (HTML).
+To view the functions defined by the _exportable_ library click [here](docs/images/Libraries.jpg).
 
 #### Expression
 
@@ -245,9 +239,9 @@ includes the following methods:
 
 #### List
 
-#### Literal
-
 #### Logical
+A component whose type implements the _logical_ function library supports boolean logic.
+To view the functions defined by the _logical_ library click [here](docs/images/Libraries.jpg).
 
 #### Message
 
@@ -266,6 +260,9 @@ includes the following methods:
 #### Number
 
 #### Numerical
+A component whose type implements the _numerical_ function library extends the set of scalable
+functions to include conjugation, multiplication, division, and exponentiation.
+To view the functions defined by the _numerical_ library click [here](docs/images/Libraries.jpg).
 
 #### Option
 
@@ -304,6 +301,9 @@ includes the following methods:
 #### Result
 
 #### Scalable
+A component whose type implements the _scalable_ function library supports a limited set of numerical
+functions including inversion, addition, subtraction, and multiplication by a factor.
+To view the functions defined by the _scalable_ library click [here](docs/images/Libraries.jpg).
 
 #### Sequential
 A component whose type supports the _sequential_ interface consists of a sequence of items that have a

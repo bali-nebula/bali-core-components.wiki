@@ -23,6 +23,7 @@ comparator
 component
 composite
 condition
+continuous
 contract
 credentials
 criteria
@@ -47,7 +48,6 @@ interface
 iterator
 key
 list
-literal
 logical
 message
 method

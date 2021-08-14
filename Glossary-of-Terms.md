@@ -45,6 +45,8 @@ An _attribute_ of a component is a subcomponent that is referenced by one or mor
 either a key to an association maintained by a catalog or a number in the range [1..size] specifying an
 item in a collection of that size. An example of an attribute would be `customer[27, $name]` which would
 return the name of the 27th customer in a list of customers.
+To view the language syntax for an attribute click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
 #### Bag
 A _bag_ is a shared collection of messages residing in the Bali Nebula™. Each bag is used to exchange
@@ -149,6 +151,8 @@ To view the messages supported by the composite interface click [here](docs/imag
 A _condition_ is an expression in a control statement that determines which code block will be executed.
 The value of the condition will be a boolean. All component types support a method that resolves their
 value to a boolean value.
+To view the language syntax for a condition within a control statement click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
 #### Continuous
 A component whose type implements the _continuous_ function library has a value which can be converted into a
@@ -170,6 +174,8 @@ validate the signed credentials using the client's public certificate.
 A _criteria_ is an expression in a control statement that determines which of a set of code blocks will be
 executed. The desired code block will selected based on whether or not the option pattern for that code block
 matches the specified criteria.
+To view the language syntax for the criteria within a control statement click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
 #### Discrete
 A component whose type implements the _discrete_ function library has a value which can be converted into a
@@ -240,6 +246,8 @@ To view the language syntax for an expression click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
 
 #### Function
+To view the language syntax for a function within an expression click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
 
 #### Granularity
 
@@ -250,6 +258,8 @@ To view the language syntax for an expression click
 #### HTML
 
 #### Index
+To view the language syntax for indices click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
 
 #### Interface
 To view the type definition for an interface click [here](docs/images/Types.jpg).
@@ -262,6 +272,8 @@ To view the type definition for an interface click [here](docs/images/Types.jpg)
 To view the type definition for a library click [here](docs/images/Types.jpg).
 
 #### List
+To view the language syntax for a list click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 #### Logical
 A component whose type implements the _logical_ function library supports boolean logic.
@@ -289,6 +301,8 @@ functions to include conjugation, multiplication, division, and exponentiation.
 To view the functions defined by the numerical library click [here](docs/images/Libraries.jpg).
 
 #### Option
+To view the language syntax for an option within a control statement click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
 #### Parameter
 
@@ -308,14 +322,20 @@ To view the type definition for a primitive click [here](docs/images/Types.jpg).
 #### Procedural
 
 #### Procedure
+To view the language syntax for a procedure click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 #### Protocol
 
 #### Queue
 
 #### Range
+To view the language syntax for a range click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 #### Recipient
+To view the language syntax for a recipient click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
 #### Reference
 
@@ -347,8 +367,6 @@ To view the messages supported by the sequential interface click [here](docs/ima
 A component whose type implements the _sortable_ interface is a sequence whose items may be sorted using
 either the default "natural" ordering or using a custom comparable.
 To view the messages supported by the sortable interface click [here](docs/images/Interfaces.jpg).
-
-#### Source
 
 #### SSM
 

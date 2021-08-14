@@ -75,6 +75,7 @@ project=../../source/js-bali-component-framework
 grep "^[a-z][a-zA-Z0-9]*:" ${project}/src/grammar/*.g4 | cut -f2 -d: | sort >> ${words}
 sed -i '' 's/funcxion/function/g' ${words}
 sed -i '' '/^[a-z]*Clause/d' ${words}
+sed -i '' '/^source/d' ${words}
 
 # extract the names of the classes
 for directory in "abstractions" "collections" "structures" ; do

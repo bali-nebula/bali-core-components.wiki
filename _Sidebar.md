@@ -6,3 +6,4 @@
  * [Collections](Collections)
  * [Aspects](Aspects)
  * [Types](Types)
+ * [Glossary of Terms](Glossary-of-Terms)

@@ -6,8 +6,8 @@
  * [S-Z](#Scalable)
 
 #### Abstraction
-An _abstraction_ is an abstract class which cannot be instantiated, but which defines methods that are inherited
-by all concrete subclasses of the abstract class which themselves may be instantiated.
+An _abstraction_ is an abstract class which cannot be instantiated. An abstraction defines the messages and
+functions that must be implemented by all concrete subclasses of the abstract class.
 
 #### Access
 The _access_ enumeration defines the three possible restrictions on how a variable may be accessed:
@@ -64,11 +64,6 @@ belong to the probability elemental type where `false` represents a probability 
 a probability of one. The probability type becomes the boolean type when it is parameterized with
 `($granularity: $boolean)`. 
 
-#### Calculator
-A _calculator_ is an instance of a utility class that performs mathematical calculations taking into
-account the correct number of significant figures. It also properly handles the indeterminate forms
-involving infinity and zero.
-
 #### Catalog
 A _catalog_ is a collection type that maintains a list of associations between key elements and their
 associated component values. The associations within each catalog are sortable.
@@ -80,8 +75,8 @@ notary's private key.
 
 #### Chainable
 A component whose type supports the _chainable_ interface can be concatenated with another component of the
-same type. The result is another chainable component of the same type. The _chainable_ interface includes
-the following function:
+same type. The result is another chainable component of the same type. The _chainable_ interface is required
+by the following function:
  * `concatenation(first: chainable, second: chainable): chainable`
 
 #### Citation
@@ -147,20 +142,11 @@ A _condition_ is an expression in a control statement that determines which code
 The value of the condition will be a boolean. All component types support a method that resolves their
 value to a boolean value.
 
-#### Configurator
-A _configurator_ is an instance of a utility class that manages the storage and retrieval of configuration
-information. The configuration is stored in any POSIX compliant filesystem.
-
 #### Contract
 A _contract_ is a digitally signed document that is stored in the Bali Nebula™. It is a binding contract with
 an account whose signature can be validated by any process that accesses the contract. Because each contract
 is digitally signed it cannot be modified or deleted at a later time. A new version of the document within a
 contract may be "checked out" from the Bali Nebula™ and modified at will.
-
-#### Controller
-A _controller_ is an instance of a utility class that manages the state of a process. The possible states are
-defined using a state machine and the controller restricts the transitions between states to only those allowed
-by the state machine.
 
 #### Credentials
 _Credentials_ consist of a contract that can be used to authenticate a client with remote process. The remote
@@ -172,11 +158,6 @@ A _criteria_ is an expression in a control statement that determines which of a 
 executed. The desired code block will selected based on whether or not the option pattern for that code block
 matches the specified criteria.
 
-#### Decoder
-A _decoder_ is an instance of a utility class that has the ability to encode and decode byte strings. Byte
-strings are encoded using bases 2, 16, 32, and 64 encoding. Encoded strings can be decoded back into byte
-strings.
-
 #### Discrete
 A component whose type supports the _discrete_ interface is able to return an integer value of itself. This
 is useful when specifying sizes, indices, counters, etc. The _discrete_ interface includes the following
@@ -187,11 +168,6 @@ method:
 A _document_ is a component (generally a catalog) that can be stored in the Bali Nebula™ as a POSIX compliant
 text document. Most documents are parameterized with a type name, unique tag, and version string. When a
 document is digitally signed it becomes an immutable contract.
-
-#### Duplicator
-A _duplicator_ is an instance of a utility class that can be used to duplicate any component. The duplicate
-component captures the state of the original component in such a way that it won't change even when the
-original component is modified.
 
 #### Duration
 A _duration_ is an elemental component representing a duration of time. The duration may be positive or
@@ -249,11 +225,7 @@ includes the following methods:
 
 #### Expression
 
-#### Formatter
-
 #### Function
-
-#### Generator
 
 #### Granularity
 
@@ -301,8 +273,6 @@ includes the following methods:
 
 #### Parent
 
-#### Parser
-
 #### Pattern
 
 #### Percent
@@ -336,6 +306,15 @@ includes the following methods:
 #### Scalable
 
 #### Sequential
+A component whose type supports the _sequential_ interface consists of a sequence of items that have a
+consistent, though possibly random, order.
+The _sequential_ interface includes the following methods:
+ * `sequential.getIndex(item: component): integer`
+ * `sequential.getItem(index: integer): component`
+ * `sequential.getItems(range: range): sequential`
+ * `sequential.getIterator(): iterator`
+ * `sequential.getSize(): integer`
+ * `sequential.isEmpty(): boolean`
 
 #### Set
 
@@ -344,8 +323,6 @@ includes the following methods:
 #### Slot
 
 #### Sortable
-
-#### Sorter
 
 #### Source
 
@@ -372,8 +349,6 @@ includes the following methods:
 #### Tree
 
 #### Type
-
-#### Validator
 
 #### Value
 

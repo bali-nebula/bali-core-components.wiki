@@ -1,9 +1,9 @@
 ### Contents
- * [A-C](#Abstraction)
- * [D-H](#Decoder)
- * [I-N](#Index)
- * [O-R](#Option)
- * [S-Z](#Scalable)
+ * [`A - C`](#Abstraction)
+ * [`D - H`](#Decoder)
+ * [`I - N`](#Index)
+ * [`O - R`](#Option)
+ * [`S - Z`](#Scalable)
 
 ### Abstraction
 An _abstraction_ is an abstract class which cannot be instantiated. An abstraction defines the messages and

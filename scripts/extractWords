@@ -24,7 +24,6 @@ method
 existence
 visibility
 access
-permission
 parent
 encoding
 granularity
@@ -33,6 +32,8 @@ EOF
 # add the digital notary concepts
 cat << EOF >> ${words}
 account
+role
+permission
 token
 protocol
 notary
@@ -99,5 +100,6 @@ sed -i '' 's/credential/credentials/g' ${words}
 sort -u -f -o ${words} ${words}
 
 # extract terms from glossary
-grep "^#### " Glossary-of-Terms.md | cut -f2 -d" " | awk '{print tolower($0)}' > ${terms}
+grep "^### " Glossary-of-Terms.md | cut -f2 -d" " | awk '{print tolower($0)}' > ${terms}
+sed -i '' '/^contents/d' ${terms}
 

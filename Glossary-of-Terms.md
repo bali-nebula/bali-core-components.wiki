@@ -23,6 +23,13 @@ to buy the digital tokens that are used to pay for processing time and resources
 #### Angle
 An _angle_ is an elemental component representing the mathematical concept of the same name. An angle
 is limited to the range (`-π..π`] in radians or equivalently (`-180..180`] in degrees.
+```
+~π
+~90($units: $degrees)
+```
+
+To view the language syntax for an angle click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Argument
 An _argument_ is a variable that is passed along when a message is sent to a target component. The value of the
@@ -37,16 +44,26 @@ To view the type definition for an aspect click [here](docs/images/Aspects.jpg).
 #### Association
 An _association_ is a pairing of an elemental key and an associated value which is a component. Associations
 are maintained by catalogs. An example of an association would be `$age: 18`.
+```
+$name: "Addams"
+$age: 42($units: $years)
+```
+
 To view the language syntax for an association click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 #### Attribute
 An _attribute_ of a component is a subcomponent that is referenced by one or more indices. Each index is
 either a key to an association maintained by a catalog or a number in the range [1..size] specifying an
-item in a collection of that size. An example of an attribute would be `customer[27, $name]` which would
-return the name of the 27th customer in a list of customers.
+item in a collection of that size. An example of an attribute which would return the name of the 27th
+customer in a list of customers is:
+```
+customer[27, $name]
+```
+
 To view the language syntax for an attribute click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
+To view the type definition for an attribute click [here](docs/images/Aspects.jpg).
 
 #### Bag
 A _bag_ is a shared collection of messages residing in the Bali Nebula™. Each bag is used to exchange
@@ -58,11 +75,24 @@ so a bag is used instead. Probability dictates that any given message won't resi
 #### Binary
 A _binary_ string is an elemental component representing an array of bytes. A binary string can be used
 to capture binary data like images and videos.
+```
+'1011010111010100'($encoding: $base2)
+'2STVS5X9AB5P136G10MSFX2AHBV4JC0DLJD66' -- default is base 32
+```
+
+To view the language syntax for a binary string click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Block
 A _block_ is a tree structure containing the code that defines what should occur when that block is
 executed by a processor within the Bali Virtual Machine™. Blocks are contained within control statements
 and executed conditionally.
+```
+{
+    $total := total + credit
+}
+```
+
 To view the language syntax for a block click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
@@ -75,6 +105,14 @@ a probability of one. The probability type becomes the boolean type when it is p
 #### Catalog
 A _catalog_ is a collection type that maintains a sequence of associations between key elements and their
 associated component values. The associations within each catalog may be sorted or reordered.
+```
+[
+    $type: /bali/elements/Probability/v1($granularity: $boolean)
+    $visibility: $private
+    $default: false
+]
+```
+
 To view the language syntax for a catalog click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
@@ -93,6 +131,17 @@ A _citation_ is a document that is used to cite another document by specifying i
 version, and a digital digest that acts as a "fingerprint" of the cited document such that if that document
 is changed, the digital digest won't match the changed version. This ensures that a cited document cannot be
 messed with either intentionally or accidentally.
+```
+[
+    $protocol: v2
+    $tag: #HSPJ9GJ347D6D294YS0R6TQW33GDCSRS
+    $version: v1
+    $digest: '
+        4N4VC1SWN3VWWX3QDH0AJD1MNQ7MNPK7VX0RHLLV376B5RZML0Q7Z05SAR11
+        2PJFZXMX5JSTZ9R5XRHRQMXG95BRWTB74LYXTAXT1P8
+    '
+]($type: /bali/notary/Citation/v1)
+```
 
 #### Class
 A _class_ is a type which can be instantiated. It defines the libraries, interfaces, attributes, methods,
@@ -121,8 +170,17 @@ A _comment_ is a type of statement that is used for documentation purposes only.
 and the Bali Virtual Machine™. Comments can either be a single-line comment prefixed with `-- `, or a multi-line
 comment bracketed with `/*` and `*/`. Multi-line comments can be nested allowing easy commenting out of large
 sections of code.
+```
+-- This is a single line comment
+
+/*
+This is a multiline comment block
+*/
+```
+
 To view the language syntax for a comment click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Comparable
 Two components whose type implements the _comparable_ function library can be compared with each another in
@@ -190,6 +248,13 @@ document is digitally signed it becomes an immutable contract.
 #### Duration
 A _duration_ is an elemental component representing a duration of time. The duration may be positive or
 negative and any aspect of it from milliseconds to years may be retrieved as an integer.
+```
+~P5W -- 5 weeks
+~P6Y5M4DT3H2M1S -- 6 years, 5 months, 4 days, 3 hours, 2 minutes and 1 second
+```
+
+To view the language syntax for a duration click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Element
 The _element_ abstraction defines the interfaces, methods, and generated events that all concrete element
@@ -212,12 +277,14 @@ enumerated type.
 To view the type definition for an enumeration click [here](docs/images/Types.jpg).
 
 #### Event
-An _event_ is an aspect type whose instances are catalogs that define the types of events that can be published
-by the type defining the events. Each event type has a unique tag attribute that can be used to subscribe to
-that type of event. A type subscribes to an event type by defining an event handler for the event types that it
-is interested in. When an event of a matching type is published the Bali Nebula™ automatically notifies all
-instances of types that are interested in that event type by sending a notification message with the matching
-event as an argument to each instance. The matching event handler is then executed for each instance.
+An _event_ is an aspect of a type whose instances are catalogs that define the types of events that can be
+published by the type defining the events. Each event type has a unique tag attribute that can be used to
+subscribe to that type of event. A type subscribes to an event type by defining an event handler for the
+event types that it is interested in. When an event of a matching type is published the Bali Nebula™
+automatically notifies all instances of types that are interested in that event type by sending a
+notification message with the matching event as an argument to each instance. The matching event handler
+is then executed for each instance.
+To view the type definition for an event click [here](docs/images/Aspects.jpg).
 
 #### Exception
 An _exception_ is a catalog that captures the attributes associated with an error condition. When something
@@ -249,8 +316,14 @@ To view the language syntax for an expression click
 A _function_ is a type of expression that takes a sequence of parameters and returns a new component as its
 result. The Bali Virtual Machine™ implements a set of intrinsic functions which are called when a function
 is encountered in an expression.
+```
+cosine(angle)
+later(yesterday, ~P1W)
+```
+
 To view the language syntax for a function within an expression click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
+To view the type definition for a function click [here](docs/images/Aspects.jpg).
 
 #### Granularity
 The _granularity_ enumeration defines the how granular a probability is.
@@ -265,6 +338,7 @@ A _handler_ defines the code that should be automatically executed by the Bali V
 of interest occurs. An exception handler is a code block that is executed when an exception matching the handler
 criteria is thrown. An event handler is a procedure containing code that is executed when an event of interest
 was published by another process. Handlers are defined as part of a type definition.
+To view the type definition for an event handler click [here](docs/images/Aspects.jpg).
 
 #### HSM
 A _hardware security module_ (HSM) is a physically separate and secure module that is used for performing
@@ -307,6 +381,16 @@ To view the type definition for a library click [here](docs/images/Types.jpg).
 #### List
 A _list_ is a collection type that maintains a sequence of items, each item being a component.
 The items within each list may be sorted or reordered.
+```
+[1, 2, 3]
+[
+    $alpha
+    $beta
+    $gamma
+    $delta
+]
+```
+
 To view the language syntax for a list click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
@@ -315,20 +399,84 @@ A component whose type implements the _logical_ function library supports boolea
 To view the functions defined by the logical library click [here](docs/images/Libraries.jpg).
 
 #### Message
+Each _message_ is an aspect of a type defining the parameters that may be passed with the message to an instance
+of the type. Each message has a unique symbol identifying the message.
+To view the type definition for a message click [here](docs/images/Aspects.jpg).
 
 #### Method
+Each _method_ is an aspect of a type defining the procedure that should be executed when an instance of the
+type receives the message associated with the method.
+To view the type definition for a method click [here](docs/images/Aspects.jpg).
 
 #### Moment
+A _moment_ is an elemental component representing a moment in time at a specific location in the world.
+```
+<1980-04-01> is April Fool's Day 1980
+<2018-08-24T17:30> is 5:30pm on August 24th, 2018
+<2017-12-30T13:38:35.726>($country: "Spain", $city: "Madrid")
+```
+
+To view the language syntax for a moment click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Name
+A _name_ is an elemental component representing a globally unique name in a hierarchical name space.
+```
+/bali
+/acme/parts/Widget/v2.13
+```
+
+To view the language syntax for a name click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Narrative
+A _narrative_ is a text element that spans multiple lines. A text narrative may contain embedded procedures
+which are executed each time the text narrative is accessed and each procedure is replaced by the result
+of the executed procedure. This is an efficient way to implement document templates.
+```
+"
+    This is a narrative containing
+    both "double" and 'single' quotes,
+    and embedded code {$version}.
+"
+```
+
+To view the language syntax for a narrative click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Notary
+A _notary_ is used to digitally sign (notarize) a document in a way that can easily be validated at a
+future time. If the document is later modified, the digital signature will no longer match the notarized
+document.
+To view the documentation on the Bali Digital Notary™ click
+[here](https://github.com/craterdog-bali/js-bali-digital-notary/wiki).
 
 #### Note
+A _note_ is a single line comment. It may show up as a statement in a procedure, or tacked on to the end of
+a component.
+```
+$answer: 42 -- obviously!
+```
+
+To view the language syntax for a note click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Number
+```
+42          -- integer
+1.23E-56    -- pure real number
+-5i         -- pure imaginary number
+(-3, 4i)    -- complex number in rectangular form
+(1 e^~2.3i) -- complex number in polar form
+e           -- Euler's constant
+φ           -- the golden mean
+∞           -- infinity
+```
+
+To view the language syntax for a number click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Numerical
 A component whose type implements the _numerical_ function library extends the set of scalable
@@ -340,12 +488,18 @@ To view the language syntax for an option within a control statement click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
 #### Parameter
+To view the type definition for a parameter click [here](docs/images/Aspects.jpg).
 
 #### Parent
 
 #### Pattern
+To view the language syntax for a pattern click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Percent
+To view the language syntax for a percent click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Permission
 
@@ -353,6 +507,9 @@ To view the language syntax for an option within a control statement click
 To view the type definition for a primitive click [here](docs/images/Types.jpg).
 
 #### Probability
+To view the language syntax for a probability click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Procedural
 
@@ -373,6 +530,8 @@ To view the language syntax for a recipient click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
 #### Reference
+To view the language syntax for a reference click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Reflective
 A component whose type implements the _reflective_ interface is able to look at its own type information.
@@ -417,12 +576,19 @@ To view the language syntax for a statement click
 To view the type definition for a structure click [here](docs/images/Types.jpg).
 
 #### Symbol
+To view the language syntax for a symbol click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Tag
+To view the language syntax for a tag click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Template
 
 #### Text
+To view the language syntax for a text string click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Token
 
@@ -437,6 +603,8 @@ To view the language syntax for a value click
 #### Variable
 
 #### Version
+To view the language syntax for a version string click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
 #### Visibility
 

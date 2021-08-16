@@ -144,10 +144,11 @@ messed with either intentionally or accidentally.
 ```
 
 ### Class
-A _class_ is a type which can be instantiated. It defines the libraries, interfaces, attributes, methods,
-and generated events that an instance of the class supports. It also defines event handlers for the types
-of events that instances of the class are interested in. Since a class is a type, it also supports the same
-aspects that all types do.
+A _class_ is a type which can be **explicitly** instantiated and combines the aspects of both the primitive
+type and the structure type. It defines the libraries, interfaces, attributes, methods, and generated events
+that an instance of the class supports. It also defines event handlers for the types of events that instances
+of the class are interested in. Since a class is a type, it also supports the same additional aspects that
+all types do.
 To view the type definition for a class click [here](docs/images/Types.jpg).
 
 ### Code
@@ -532,22 +533,29 @@ match the Bali Document Notation™ format of a component.
 To view the language syntax for a pattern click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
 
-### Percent
-To view the language syntax for a percent click
+### Percentage
+A _percentage_ is an elemental component representing the percentage of something.
+To view the language syntax for a percentage click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
 
 ### Permission
-The _permission_ enumeration defines the three possible restrictions on how a variable may be accessed:
- * `$readOnly`: the variable can only be read and not updated
+A _permission_ is an attribute within a permissions document that specifies which role may access and/or
+update a specified document. Each document that is maintained by the Bali Nebula™ has an associated
+permissions document.
 
 ### Primitive
+A _primitive_ is a type which can only be **implicitly** instantiated from a literal Bali Document Notation™
+source string or as the result of an intrinsic function call.  A primitive type defines the interfaces and
+methods implementing the messages that an instance of the primitive type supports. Since a primitive is a
+type, it also supports the same additional aspects that all types do.
 To view the type definition for a primitive click [here](docs/images/Types.jpg).
 
 ### Probability
+A _probability_ is an elemental component representing the probability of some event. The values are in the
+range [`0..1`] with zero being impossible (`false`) and one being certain (`true`). A probability may be
+parameterized to only allow the boolean values of `false` and `true`.
 To view the language syntax for a probability click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
-
-### Procedural
 
 ### Procedure
 To view the language syntax for a procedure click

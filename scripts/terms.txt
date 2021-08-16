@@ -63,11 +63,10 @@ option
 parameter
 parent
 pattern
-percent
+percentage
 permission
 primitive
 probability
-procedural
 procedure
 protocol
 queue

@@ -42,7 +42,7 @@ attribute that describes the role that the aspect plays for components of that t
 To view the type definition for an aspect click [here](docs/images/Aspects.jpg).
 
 ### Association
-An _association_ is a pairing of an elemental key and an associated value which is a component. Associations
+An _association_ is a primitive type that pairs an elemental key with an associated component value. Associations
 are maintained by catalogs. An example of an association would be `$age: 18`.
 ```
 $name: "Addams"
@@ -558,6 +558,8 @@ To view the language syntax for a probability click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
 
 ### Procedure
+A _procedure_ is a primitive type that maintains the code that is executed by the Bali Virtual Machine™ when
+the message or function associated with the procedure is processed.
 To view the language syntax for a procedure click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 

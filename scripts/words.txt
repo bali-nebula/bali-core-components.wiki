@@ -72,8 +72,8 @@ protocol
 queue
 range
 recipient
-reference
 reflective
+resource
 response
 result
 role

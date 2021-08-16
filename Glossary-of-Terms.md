@@ -564,24 +564,68 @@ To view the language syntax for a procedure click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 ### Protocol
+A _protocol_ defines the version of the security algorithms used by the Bali Digital Notary™. As better security
+algorithms are developed and security issues addressed, the protocol version will be incremented over time.
+To view the documentation on the Bali Digital Notary™ click
+[here](https://github.com/craterdog-bali/js-bali-digital-notary/wiki).
 
 ### Queue
+A _queue_ is a collection type that maintains a sequence of items, each item being a component. The items in
+the queue are removed in the order in which they were added.
+```
+[
+    $alpha
+    $beta
+    $gamma
+    $delta
+]($type: /bali/collections/Queue/v1)
+```
+
+The Bali Document Notation™ for a queue looks like a list but is parameterized with an explicit type.
+To view the type definition for a queue click [here](docs/images/Collections.jpg).
+
 
 ### Range
+A _range_ is a primitive type that specifies the two endpoints of a range of values. The first and last
+value are elemental types. Integer ranges may be iterated over.
+```
+..    -- all integers
+0..   -- whole numbers
+..-1  -- negative integers
+1..25
+"A".."F"
+$red..$green
+<1962>..<2022>  -- sixty years
+```
+
+the message or function associated with the procedure is processed.
 To view the language syntax for a range click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 ### Recipient
+The _recipient_ is the part of an evaluate statement that receives the result of the expression evaluation.
+The recipient may either be a symbol representing the variable in which to store the result, or it may
+refer to an attribute of a composite component. If the latter, the value of the attribute is updated with
+the result of the evaluation. If no recipient is specified in the statement, the result of the procedure is
+set to the result of the evaluation.
+
 To view the language syntax for a recipient click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
-
-### Reference
-To view the language syntax for a reference click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
 
 ### Reflective
 A component whose type implements the _reflective_ interface is able to look at its own type information.
 To view the messages supported by the reflective interface click [here](docs/images/Interfaces.jpg).
+
+### Resource
+A _resource_ is an elemental component representing a [universal resource identifier](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) (URI). A resource consists of the following parts:
+ * _scheme_ - the protocol or type of resource
+ * _authority_ - the company or person that maintains the resource
+ * _path_ - a unique name for the resource
+ * _query_ - optional criteria to constrain the resulting resource
+ * _fragment_ - an optional identifier refering to a fragment of the resource
+
+To view the language syntax for a resource click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
 
 ### Response
 

@@ -85,7 +85,7 @@ To view the language syntax for a binary string click
 
 ### Block
 A _block_ is a tree structure containing the code that defines what should occur when that block is
-executed by a processor within the Bali Virtual Machine™. Blocks are contained within control statements
+executed by the Bali Virtual Machine™. Blocks are contained within control statements
 and executed conditionally.
 ```
 {
@@ -159,10 +159,10 @@ To view the language syntax for code click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 ### Collection
-The _collection_ abstraction defines the libraries, interfaces, attributes, methods, and generated events
-that all concrete collection classes support. It also provides the method implementations that are invariant
-across all collection classes. The messages in the interfaces focus on the management of a group of items that
-are contained in the collection. Each item is a component.
+The _collection_ abstraction defines the interface and additional messages that all concrete collection
+classes support.  It also provides the method implementations that are invariant across all collection
+classes. The messages defined in the collection class focus on the management of the items that make up
+the collections. The items in a collection are components.
 To view the language syntax for a collection click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
@@ -345,6 +345,8 @@ To view the type definition for an event handler click [here](docs/images/Aspect
 A _hardware security module_ (HSM) is a physically separate and secure module that is used for performing
 security related operations in a way that cannot be tampered with. It can be used for digitally signing or
 encrypting a document.
+To view the documentation on the Bali Digital Notary™ click
+[here](https://github.com/craterdog-bali/js-bali-digital-notary/wiki).
 
 ### HTML
 _HyperText Markup Language_ (HTML) is the format used by most web sites for capturing web content. A browser
@@ -571,7 +573,7 @@ To view the documentation on the Bali Digital Notary™ click
 
 ### Queue
 A _queue_ is a collection type that maintains a sequence of items, each item being a component. The items in
-the queue are removed in the order in which they were added.
+the queue are removed in the order in which they were added (first in first out).
 ```
 [
     $alpha
@@ -583,7 +585,6 @@ the queue are removed in the order in which they were added.
 
 The Bali Document Notation™ for a queue looks like a list but is parameterized with an explicit type.
 To view the type definition for a queue click [here](docs/images/Collections.jpg).
-
 
 ### Range
 A _range_ is a primitive type that specifies the two endpoints of a range of values. The first and last
@@ -628,10 +629,18 @@ To view the language syntax for a resource click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
 
 ### Response
+The _response_ to a message will be a component that is either the result of the processing or an exception
+if one was thrown by the Bali Virtual Machine™ during processing and not handled by and matching handler.
 
 ### Result
+The _result_ of an intrinsic function call or of the processing that occurred within the Bali Virtual Machine™
+when a message was sent to a component is always a component. If the message processing is not expected to
+return a result, the `none` component is returned.
 
 ### Role
+A _role_ identifies a group of accounts that have similar duties and permissions to act upon the documents
+that are managed by the Bali Nebula™. A role ties one or more accounts to a permissions document. A permissions
+document ties one or more documents to a role.
 
 ### Scalable
 A component whose type implements the _scalable_ function library supports a limited set of numerical
@@ -644,10 +653,44 @@ consistent, though possibly random, order.
 To view the messages supported by the sequential interface click [here](docs/images/Interfaces.jpg).
 
 ### Set
+A _set_ is an ordered collection type that maintains a sequence of items, each item being a unique component.
+The items in the set are maintained in their "natural" order regardless of the order they were added to the set.
+```
+[
+    $alpha
+    $beta
+    $delta
+    $gamma
+]($type: /bali/collections/Set/v1)
+```
+
+The Bali Document Notation™ for a set looks like a list but is parameterized with an explicit type.
+To view the type definition for a set click [here](docs/images/Collections.jpg).
 
 ### Signature
+A _digital signature_ is a binary string that is added to a contract when an account is notarizing a document.
+The digital signature could only have been created by the account and may be validated by any person or process
+at any time using the public certificate associated with the notary key that was used to notarize the document.
+```
+    $signature: '
+        S0YQ9Q5JYJMAFCGR39BV0JN7JQ1LJWCFR8D4QK761SVZ1S80AKNVNBR54VB9
+        WBS080MYA7N443WD4SVDA32814QD03TFG623NV91T0H
+    '
+```
+To view the documentation on the Bali Digital Notary™ click
+[here](https://github.com/craterdog-bali/js-bali-digital-notary/wiki).
 
 ### Slot
+A _slot_ is the space between items in a sequence that is being iterated over. An iterator is always positioned
+in a slot between items so that it can retrieve either the previous item (before the slot) or the next item
+(after the slot). When an iterator moves forward or backward it jumps from slot to slot.
+```
+     [item 1] . [item 2] . [item 3] ... [item N]
+   ^          ^          ^          ^            ^
+ slot 0     slot 1     slot 2     slot 3       slot N
+```
+
+To view the type definition for an iterator click [here](docs/images/Components.jpg).
 
 ### Sortable
 A component whose type implements the _sortable_ interface is a sequence whose items may be sorted using
@@ -655,14 +698,41 @@ either the default "natural" ordering or using a custom comparable.
 To view the messages supported by the sortable interface click [here](docs/images/Interfaces.jpg).
 
 ### SSM
+A _software security module_ (SSM) is a software-based secure module that is used for testing instead of a
+hardware security module (HSM). A SSM is not secure and should only be used for testing purposes.
+To view the documentation on the Bali Digital Notary™ click
+[here](https://github.com/craterdog-bali/js-bali-digital-notary/wiki).
 
 ### Stack
+A _stack_ is a collection type that maintains a sequence of items, each item being a component. The items in
+the stack are removed in the reverse order (last in first out) in which they were added. It operates like a
+stack of plates.
+```
+[
+    $delta
+    $gamma
+    $beta
+    $alpha
+]($type: /bali/collections/Stack/v1)
+```
+
+The Bali Document Notation™ for a queue looks like a list but is parameterized with an explicit type.
+To view the type definition for a queue click [here](docs/images/Collections.jpg).
 
 ### Statement
+A _statement_ is a generally a tree structure containing a main clause and an optional exception handler
+clause. The main clause is executed by the Bali Virtual Machine™ and if an exception is thrown during the
+execution, the exception handler clause is traversed looking for a matching exception pattern. The
+associated handler code block is executed if the pattern matches. A comment also qualifies as a statement
+but it has no effect on the Bali Virtual Machine™.
 To view the language syntax for a statement click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
 
 ### String
+The _string_ abstraction defines the library and interface that all concrete string classes support.
+It also provides the method implementations that are invariant across all string classes. The messages
+defined in the interface focus on the access to the characters and numbers that make up the strings.
+To view the type definition for a string click [here](docs/images/Elements.jpg).
 
 ### Structure
 To view the type definition for a structure click [here](docs/images/Types.jpg).

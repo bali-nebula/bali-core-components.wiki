@@ -73,7 +73,7 @@ order in which the messages are retrieved from the bag is **random** instead of 
 so a bag is used instead. Probability dictates that any given message won't reside in a bag for very long.
 
 ### Binary
-A _binary_ string is an elemental component representing an array of bytes. A binary string can be used
+A _binary string_ is an elemental string component representing an array of bytes. A binary string can be used
 to capture binary data like images and videos.
 ```
 '1011010111010100'($encoding: $base2)
@@ -439,7 +439,7 @@ of the executed procedure. This is an efficient way to implement document templa
 "
     This is a narrative containing
     both "double" and 'single' quotes,
-    and embedded code {$version}.
+    and embedded code {version}.
 "
 ```
 
@@ -740,20 +740,49 @@ instances of the structure are interested in.
 To view the type definition for a structure click [here](docs/images/Types.jpg).
 
 ### Symbol
+A _symbol_ is an elemental component representing a symbol for a variable, function, message, etc.
+```
+$result
+$Concatenation
+$phase
+```
+
 To view the language syntax for a symbol click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
 
 ### Tag
+A _symbol_ is an elemental component representing a randomly generated unique identifier.
+```
+#9V2AKA04  -- locally unique
+#TC0BX62YPTNX76LNLC  -- globally unique
+#L31HGDH3KQRD78XCMBPPMV2XQT9PP39W  -- galactically unique
+```
+
 To view the language syntax for a tag click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
 
 ### Template
+A _template_ is a catalog that acts as a template for another catalog or document. The attributes in the
+template are used to seed the attributes in the new catalog or document.
 
 ### Text
+A _text string_ is an elemental string component representing a string of characters. A text string may be
+on a single line separated by double quote marks.  Or a text string may be a text narrative spanning multiple
+lines and separated by empty lines containing double quotes.
+```
+"This is a single line text string."
+"
+    This is a multiline text narrative containing
+    both "double" and 'single' quotes, and embedded
+    code {version}.
+"
 To view the language syntax for a text string click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
 
 ### Token
+A _token_ is a fraud-proof version of digital money associated with a PayPal™ account. A user of the
+Bali Nebula™ must purchase tokens via PayPal™ to pay for processing time and resources managed by the
+Bali Nebula™.
 
 ### Tree
 

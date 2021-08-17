@@ -145,10 +145,9 @@ messed with either intentionally or accidentally.
 
 ### Class
 A _class_ is a type which can be **explicitly** instantiated and combines the aspects of both the primitive
-type and the structure type. It defines the libraries, interfaces, attributes, methods, and generated events
-that an instance of the class supports. It also defines event handlers for the types of events that instances
-of the class are interested in. Since a class is a type, it also supports the same additional aspects that
-all types do.
+type and the structure type. It defines the libraries, interfaces, functions, messages, methods, attributes,
+and generated events that an instance of the class supports. It also defines event handlers for the types of
+events that instances of the class are interested in.
 To view the type definition for a class click [here](docs/images/Types.jpg).
 
 ### Code
@@ -547,9 +546,9 @@ permissions document.
 
 ### Primitive
 A _primitive_ is a type which can only be **implicitly** instantiated from a literal Bali Document Notation™
-source string or as the result of an intrinsic function call.  A primitive type defines the interfaces and
-methods implementing the messages that an instance of the primitive type supports. Since a primitive is a
-type, it also supports the same additional aspects that all types do.
+source string or as the result of an intrinsic function call.  A primitive type defines the libraries,
+interfaces, functions, messages and methods implementing the messages that an instance of the primitive type
+supports.
 To view the type definition for a primitive click [here](docs/images/Types.jpg).
 
 ### Probability
@@ -735,10 +734,9 @@ defined in the interface focus on the access to the characters and numbers that 
 To view the type definition for a string click [here](docs/images/Elements.jpg).
 
 ### Structure
-A _structure_ is a type which can be **explicitly** instantiated.  It defines the libraries, interfaces, attributes, methods, and generated events
-that an instance of the class supports. It also defines event handlers for the types of events that instances
-of the class are interested in. Since a class is a type, it also supports the same additional aspects that
-all types do.
+A _structure_ is a type which can be **explicitly** instantiated.  It defines the attributes and events
+that an instance of the structure supports. It also defines event handlers for the types of events that
+instances of the structure are interested in.
 To view the type definition for a structure click [here](docs/images/Types.jpg).
 
 ### Symbol

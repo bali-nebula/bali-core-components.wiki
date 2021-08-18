@@ -15,6 +15,7 @@ The _access_ enumeration defines the three possible restrictions on how a variab
  * `$readOnly`: the variable can only be read and not updated
  * `$readWrite`: the variable can be read and updated
  * `$writeOnly`: the variable can only be written but not read (useful for passwords).
+To view the type definition for the access enumeration click [here](docs/images/Aspects.jpg).
 
 ### Account
 An _account_ is setup for each user of the Bali Nebula™. Each account is tied to a PayPal™ account that is used
@@ -477,7 +478,7 @@ e           -- Euler's constant
 ```
 
 To view the language syntax for a number click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements).
 
 ### Numerical
 A component whose type implements the _numerical_ function library extends the set of scalable
@@ -518,7 +519,7 @@ are shown within parentheses as a catalog appended to the component.
 ```
 
 To view the language syntax for a catalog of parameters click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 To view the type definition for a parameter click [here](docs/images/Aspects.jpg).
 
 ### Parent
@@ -532,12 +533,12 @@ A _pattern_ is an elemental component representing a
 [regular expression](https://en.wikipedia.org/wiki/Regular_expression) that can be used to attempt to
 match the Bali Document Notation™ format of a component.
 To view the language syntax for a pattern click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements).
 
 ### Percentage
 A _percentage_ is an elemental component representing the percentage of something.
 To view the language syntax for a percentage click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements).
 
 ### Permission
 A _permission_ is an attribute within a permissions document that specifies which role may access and/or
@@ -556,7 +557,7 @@ A _probability_ is an elemental component representing the probability of some e
 range [`0..1`] with zero being impossible (`false`) and one being certain (`true`). A probability may be
 parameterized to only allow the boolean values of `false` and `true`.
 To view the language syntax for a probability click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements).
 
 ### Procedure
 A _procedure_ is a primitive type that maintains the code that is executed by the Bali Virtual Machine™ when
@@ -625,7 +626,7 @@ A _resource_ is an elemental component representing a [universal resource identi
  * _fragment_ - an optional identifier refering to a fragment of the resource
 
 To view the language syntax for a resource click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements).
 
 ### Response
 The _response_ to a message will be a component that is either the result of the processing or an exception
@@ -748,7 +749,7 @@ $phase
 ```
 
 To view the language syntax for a symbol click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements).
 
 ### Tag
 A _symbol_ is an elemental component representing a randomly generated unique identifier.
@@ -759,7 +760,7 @@ A _symbol_ is an elemental component representing a randomly generated unique id
 ```
 
 To view the language syntax for a tag click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements).
 
 ### Template
 A _template_ is a catalog that acts as a template for another catalog or document. The attributes in the
@@ -777,7 +778,7 @@ lines and separated by empty lines containing double quotes.
     code {version}.
 "
 To view the language syntax for a text string click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements).
 
 ### Token
 A _token_ is a fraud-proof version of digital money associated with a PayPal™ account. A user of the
@@ -785,20 +786,44 @@ Bali Nebula™ must purchase tokens via PayPal™ to pay for processing time and
 Bali Nebula™.
 
 ### Tree
+A _tree_ is a hierachical structure that is used to represent the code to be executed by the
+Bali Virtual Machine™.
+To view the type definition for a tree structure click [here](docs/images/Components.jpg).
 
 ### Type
+A _type_ is the abstract parent type of all enumerations, libraries, interfaces, primitives, structures
+and classes.  It defines the attributes that all type definitions have in common.
+To view the type definition for all these types click [here](docs/images/Types.jpg).
 
 ### Value
+A _value_ is an element, range, sequence or procedure. A parameterized value is the definition of a component.
 To view the language syntax for a value click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 ### Variable
+A _variable_ is an expression that returns the value associated with a symbol. The name of the variable is the
+same as the symbol without the leading "$" character.
+To view the language syntax for a variable click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
 
 ### Version
+A _version string_ is an elemental string component representing the version of something, usually a notarized
+contract. A version string consists of one or more integer version levels separated by the "." character. Each
+version level must be greater than zero.
+```
+v1        -- includes major version number only
+v2.54     -- includes minor version number also
+v27.3.12  -- includes patch version number also
+```
+
 To view the language syntax for a version string click
-[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements) and
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#elements).
 
 ### Visibility
+The _visibility_ enumeration defines the whether or not an aspect of a type is publicly visible:
+ * `$private`: the aspect **is not** visible outside the type definition
+ * `$public`: the aspect **is** visible outside the type definition
+To view the type definition for the visibility enumeration click [here](docs/images/Aspects.jpg).
 
 ### Visitor
 

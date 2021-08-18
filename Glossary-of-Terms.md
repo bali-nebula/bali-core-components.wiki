@@ -369,7 +369,7 @@ To view the type definition for an interface click [here](docs/images/Types.jpg)
 ### Iterator
 An _iterator_ is a component that can be used to iterate through a sequence of items. The iterator is not
 allowed to modify the sequence over which it is iterating.
-To view the type definition for an iterator click [here](docs/images/Components.jpg).
+To view the type definition for the iterator abstract type click [here](docs/images/Components.jpg).
 
 ### Key
 A _key_ is an element that is part of an association. It is associated with a value that can be any component.
@@ -826,4 +826,8 @@ The _visibility_ enumeration defines the whether or not an aspect of a type is p
 To view the type definition for the visibility enumeration click [here](docs/images/Aspects.jpg).
 
 ### Visitor
+A _visitor is a component that can be used to visit each item in a composite structure performing some
+type specific task on each item. This approach separates the tasks from the composite structure following
+the [visitor design pattern](https://en.wikipedia.org/wiki/Visitor_pattern).
+To view the type definition for the visitor abstract type click [here](docs/images/Components.jpg).
 

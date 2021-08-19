@@ -3,6 +3,7 @@
  * [Interfaces](Interfaces)
  * [Components](Components)
  * [Elements](Elements)
+ * [Strings](Strings)
  * [Collections](Collections)
  * [Aspects](Aspects)
  * [Types](Types)

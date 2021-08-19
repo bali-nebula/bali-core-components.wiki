@@ -20,15 +20,6 @@ trigonometric operations associated with geometry and complex analysis. Some exa
  * `~90($units: $degrees)`
  * `~τ` tau is the same as `~2π` or `~0`
 
-##### Binary String
-A binary element represents a binary byte string encoded in base 2, 16, 32 (default) or 64 string
-format and embedded within **single** quotes. Binary elements can be iterated over and support
-bit-wise logic operations and chaining. Some example binary strings:
- * `'1011010111010100'($encoding: $base2)`
- * `'6005A83680047804A049D8018002'($encoding: $base16)`
- * `'2STVS5X9AB5P136G10MSFX2AHBV4JC0DLJD66'`
- * `'gV2qMVdiG7XYRSqV6jg='($encoding: $base64)`
-
 ##### Time Duration
 A duration element represents a "duration of time" represented in
 [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. A time duration may be the difference
@@ -47,15 +38,6 @@ example moments in time (and space):
  * `<1962-04-01>` is April Fool's Day 1962
  * `<2018-08-24T17:30>` is 5:30pm on August 24th, 2018
  * `<2017-12-30T13:38:35.726>($country: "Spain", $city: "Madrid")`
-
-##### Global Name
-A name element resides in a global directory structure that uses standard filesystem
-notation (e.g. `/bali/types/List/v1`) to reference documents stored in the Bali Nebula™ in
-Bali Document Notation™. Name elements can be iterated over and support chaining. Some global
-names:
- * `/bali/collections/Queue/v1`
- * `/acme/accounting/reports/2019/Q3/v1.4`
- * `/acme/accounting/transactions/MXLTJVCBAHRF2WJF5RTLL4A2VZDXLY0R`
 
 ##### Complex Number
 A number element supports many types of numbers including integers, real and imaginary
@@ -103,13 +85,6 @@ web addresses, and Bali documents stored in the Bali Nebula™. Some example res
  * `<https://google.com/>`
  * `<mailto:craterdog@gmail.com>`
 
-##### Symbol
-A symbol element is used to refer to a symbol in Bali Document Notation™. Symbol elements can be
-iterated over. Some example symbols:
- * `$first`
- * `$target`
- * `$type`
-
 ##### Unique Tag
 A tag element defines a potentially [_galactically unique_](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/presos/PowerOfRandomIdentifiers.pdf)
 identifier that guarantees there will be no collisions between it and other tags, and makes the
@@ -119,25 +94,3 @@ characters. Some example tags:
  * `#6C9PN1JMWXGD4L86DMLGBTR6DND649QV` is 20 bytes long
  * `#WAL39W7LH3YMVQDSVB77WSWKK5VTY6TFC7T83Q44` is 25 bytes long
 
-##### Text String
-A text element supports both inline text strings and format preserving blocks of text
-each embedded in **double** quotes. A block of text begins with a double quote followed by an
-EOL character and is terminated by an EOL character followed by a double quote. Any character
-including double quotes may be part of a text block. Text elements can be iterated over and support
-chaining. Some example text strings:
- * `"This is a text string."`
- *
-    ```
-    "
-        This is a multiline text block containing
-        both "double" and 'single' quotes.
-    "
-    ```
-
-##### Version String
-A version element represents a version string (e.g. `v1.2.3`) in a way that makes it easy to
-manipulate specific version levels and enforces ordinal numbering of each level (i.e. no zeros
-allowed). Version elements can be iterated over. Some example version strings:
- * `v1` is a major release
- * `v2.43` is a minor release
- * `v31.2.6` is a bug patch

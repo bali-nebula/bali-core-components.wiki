@@ -5,6 +5,7 @@ Strings are elemental types that are strings of characters or numbers. Substring
 using an iterator.
 
 The following UML class diagram shows a high-level view of the string component types.
+
 ![Strings](docs/images/Strings.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.

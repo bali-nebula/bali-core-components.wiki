@@ -2,5 +2,6 @@
 
 ### Components
 The following UML class diagram shows a high-level view of some components.
+
 ![Components](docs/images/Components.jpg)
 

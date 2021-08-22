@@ -7,6 +7,7 @@ time. The lifetime of an item is not necessarily tied to the lifetime of a colle
 it.
 
 The following UML class diagram shows a high-level view of the collection types.
+
 ![Collections](docs/images/Collections.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.

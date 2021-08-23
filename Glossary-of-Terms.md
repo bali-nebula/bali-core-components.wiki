@@ -21,6 +21,9 @@ To view the type definition for the access enumeration click [here](docs/images/
 An _account_ is setup for each user of the Bali Nebula™. Each account is tied to a PayPal™ account that is used
 to buy the digital tokens that are used to pay for processing time and resources managed by the Bali Nebula™.
 
+### Ancestry
+TODO
+
 ### Angle
 An _angle_ is an elemental component representing the mathematical concept of the same name. An angle
 is limited to the range (`-π..π`] in radians or equivalently (`-180..180`] in degrees.
@@ -203,8 +206,8 @@ To view the language syntax for a component click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 ### Composite
-A component whose type implements the _composite_ interface is constructed of other components.
-To view the messages supported by the composite interface click [here](docs/images/Interfaces.jpg).
+A _composite_ type implements the structural interface and consists of attributes made of other components.
+To view the type definition for a composite click [here](docs/images/Composites.jpg).
 
 ### Condition
 A _condition_ is an expression in a control statement that determines which code block will be executed.
@@ -245,6 +248,9 @@ To view the functions defined by the discrete library click [here](docs/images/L
 A _document_ is a component (generally a catalog) that can be stored in the Bali Nebula™ as a POSIX compliant
 text document. Most documents are parameterized with a type name, unique tag, and version string. When a
 document is digitally signed it becomes an immutable contract.
+
+### Duplicator
+TODO
 
 ### Duration
 A _duration_ is an elemental component representing a duration of time. The duration may be positive or
@@ -313,6 +319,9 @@ evaluating the statement. Expressions may be recursive and fairly complex.
 To view the language syntax for an expression click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
 
+### Formatter
+TODO
+
 ### Function
 A _function_ is a type of expression that takes a sequence of parameters and returns a new component as its
 result. The Bali Virtual Machine™ implements a set of intrinsic functions which are called when a function
@@ -325,14 +334,6 @@ later(yesterday, ~P1W)
 To view the language syntax for a function within an expression click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
 To view the type definition for a function click [here](docs/images/Aspects.jpg).
-
-### Granularity
-The _granularity_ enumeration defines the how granular a probability is.
- * `$boolean`: a boolean probability can only have values `false` (`0`) and `true` (`1`)
- * `$continuous`: a continuous probability can have any **real** value in the range `0..1`
-
-Each probability has a `$granularity` parameter that is chosen from the `/bali/enumerations/Granularity`
-enumeration. The default value for this parameter is `$continuous`.
 
 ### Handler
 A _handler_ defines the code that should be automatically executed by the Bali Virtual Machine™ when something
@@ -447,6 +448,11 @@ of the executed procedure. This is an efficient way to implement document templa
 To view the language syntax for a narrative click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
+### Node
+A _node_ is a part of a tree structure that is used to represent the code to be executed by the
+Bali Virtual Machine™.
+To view the type definition for a node click [here](docs/images/Composites.jpg).
+
 ### Notary
 A _notary_ is used to digitally sign (notarize) a document in a way that can easily be validated at a
 future time. If the document is later modified, the digital signature will no longer match the notarized
@@ -528,6 +534,9 @@ If no parent attribute is specified the `/bali/abstractions/Component/v1` type i
 `/bali/abstractions/Component/v1` type has **no** parent type since it is the root of the type hierarchy.
 To view the type definition containing the parent attribute click [here](docs/images/Types.jpg).
 
+### Parser
+TODO
+
 ### Pattern
 A _pattern_ is an elemental component representing a
 [regular expression](https://en.wikipedia.org/wiki/Regular_expression) that can be used to attempt to
@@ -585,6 +594,11 @@ the queue are removed in the order in which they were added (first in first out)
 
 The Bali Document Notation™ for a queue looks like a list but is parameterized with an explicit type.
 To view the type definition for a queue click [here](docs/images/Collections.jpg).
+
+### Radial
+A component whose type implements the _radial_ library functions supports the standard trigonometric
+operations.
+To view the messages supported by the radial library click [here](docs/images/Libraries.jpg).
 
 ### Range
 A _range_ is a primitive type that specifies the two endpoints of a range of values. The first and last
@@ -646,6 +660,9 @@ document ties one or more documents to a role.
 A component whose type implements the _scalable_ function library supports a limited set of numerical
 functions including inversion, addition, subtraction, and multiplication by a factor.
 To view the functions defined by the scalable library click [here](docs/images/Libraries.jpg).
+
+### Sequence
+TODO
 
 ### Sequential
 A component whose type implements the _sequential_ interface consists of a sequence of items that have a
@@ -734,6 +751,10 @@ It also provides the method implementations that are invariant across all string
 defined in the interface focus on the access to the characters and numbers that make up the strings.
 To view the type definition for a string click [here](docs/images/Elements.jpg).
 
+### Structural
+A component whose type implements the _structural_ interface is constructed of other components.
+To view the messages supported by the structural interface click [here](docs/images/Interfaces.jpg).
+
 ### Structure
 A _structure_ is a type which can be **explicitly** instantiated.  It defines the attributes and events
 that an instance of the structure supports. It also defines event handlers for the types of events that
@@ -784,11 +805,6 @@ To view the language syntax for a text string click
 A _token_ is a fraud-proof version of digital money associated with a PayPal™ account. A user of the
 Bali Nebula™ must purchase tokens via PayPal™ to pay for processing time and resources managed by the
 Bali Nebula™.
-
-### Tree
-A _tree_ is a hierachical structure that is used to represent the code to be executed by the
-Bali Virtual Machine™.
-To view the type definition for a tree structure click [here](docs/images/Components.jpg).
 
 ### Type
 A _type_ is the abstract parent type of all enumerations, libraries, interfaces, primitives, structures

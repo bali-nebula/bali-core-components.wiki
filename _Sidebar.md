@@ -4,6 +4,7 @@
  * [Components](Components)
  * [Elements](Elements)
  * [Strings](Strings)
+ * [Composites](Composites)
  * [Collections](Collections)
  * [Aspects](Aspects)
  * [Types](Types)

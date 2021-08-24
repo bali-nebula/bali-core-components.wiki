@@ -1,6 +1,6 @@
 ### Contents
  * [`A - C`](#Abstraction)
- * [`D - H`](#Decoder)
+ * [`D - H`](#Discrete)
  * [`I - N`](#Index)
  * [`O - R`](#Option)
  * [`S - Z`](#Scalable)

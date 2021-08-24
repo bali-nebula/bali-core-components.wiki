@@ -675,6 +675,8 @@ To view the functions defined by the scalable library click [here](docs/images/L
 ### Sequence
 A _sequence_ is an ordered collection of components contained within a document. Each sequence of components
 is either a catalog or list that is surrounded by square brackets '[' and ']'.
+To view the language syntax for a sequence click
+[here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 
 ### Sequential
 A component whose type implements the _sequential_ interface consists of a sequence of items that have a

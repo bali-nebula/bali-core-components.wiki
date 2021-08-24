@@ -22,7 +22,15 @@ An _account_ is setup for each user of the Bali Nebula™. Each account is tied 
 to buy the digital tokens that are used to pay for processing time and resources managed by the Bali Nebula™.
 
 ### Ancestry
-TODO
+The _ancestry_ of a component is the list of type names from which the component inherits its functionality. The
+matriarch of all components is the `/bali/abstractions/Component` type.
+```
+[
+    /bali/abstractions/Component
+    /bali/abstractions/Collection
+    /bali/collections/Set
+]  -- the ancestry for the set [1, 2, 3, 4, 5]
+```
 
 ### Angle
 An _angle_ is an elemental component representing the mathematical concept of the same name. An angle
@@ -250,7 +258,9 @@ text document. Most documents are parameterized with a type name, unique tag, an
 document is digitally signed it becomes an immutable contract.
 
 ### Duplicator
-TODO
+A _duplicator_ is an instance of a utility class that performs a deep copy of a component. Since all element
+types are immutable they need not be copied. The resulting copy will not be affected by subsequent changes to
+the original component.
 
 ### Duration
 A _duration_ is an elemental component representing a duration of time. The duration may be positive or
@@ -320,7 +330,7 @@ To view the language syntax for an expression click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#expressions).
 
 ### Formatter
-TODO
+A _formatter_ is an instance of a utility class that formats a component into a text document.
 
 ### Function
 A _function_ is a type of expression that takes a sequence of parameters and returns a new component as its
@@ -535,7 +545,8 @@ If no parent attribute is specified the `/bali/abstractions/Component/v1` type i
 To view the type definition containing the parent attribute click [here](docs/images/Types.jpg).
 
 ### Parser
-TODO
+A _parser_ is an instance of a utility class that parses a text document and returns the corresponding
+component.
 
 ### Pattern
 A _pattern_ is an elemental component representing a
@@ -662,7 +673,8 @@ functions including inversion, addition, subtraction, and multiplication by a fa
 To view the functions defined by the scalable library click [here](docs/images/Libraries.jpg).
 
 ### Sequence
-TODO
+A _sequence_ is an ordered collection of components contained within a document. Each sequence of components
+is either a catalog or list that is surrounded by square brackets '[' and ']'.
 
 ### Sequential
 A component whose type implements the _sequential_ interface consists of a sequence of items that have a

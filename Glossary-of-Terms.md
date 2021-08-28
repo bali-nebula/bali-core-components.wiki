@@ -1,7 +1,7 @@
 ### Contents
  * [`A - C`](#Abstraction)
  * [`D - H`](#Discrete)
- * [`I - N`](#Index)
+ * [`I - N`](#Imaginary)
  * [`O - R`](#Option)
  * [`S - Z`](#Scalable)
 
@@ -364,6 +364,9 @@ _HyperText Markup Language_ (HTML) is the format used by most web sites for capt
 turns an HTML document into a graphical representation which is displayed to the user. Every document within
 the Bali Nebula™ can be transformed into its corresponding HTML format.
 
+### Imaginary
+An _imaginary_ number is a floating point number that is the imaginary part of a complex number.
+
 ### Index
 An _index_ or list of _indices_ is used to traverse a composite structure to retrieve or set a specific
 attribute within that structure. An index may be any type of element.
@@ -627,6 +630,9 @@ $red..$green
 the message or function associated with the procedure is processed.
 To view the language syntax for a range click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
+
+### Real
+An _real_ number is a floating point number that is the real part of a complex number.
 
 ### Recipient
 The _recipient_ is the part of an evaluate statement that receives the result of the expression evaluation.

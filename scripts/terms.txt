@@ -45,6 +45,7 @@ function
 handler
 hsm
 html
+imaginary
 index
 interface
 iterator
@@ -76,6 +77,7 @@ protocol
 queue
 radial
 range
+real
 recipient
 reflective
 resource

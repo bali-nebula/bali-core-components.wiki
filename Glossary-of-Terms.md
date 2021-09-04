@@ -615,19 +615,19 @@ operations.
 To view the messages supported by the radial library click [here](docs/images/Libraries.jpg).
 
 ### Range
-A _range_ is a primitive type that specifies the two endpoints of a range of values. The first and last
-value are elemental types. Integer ranges may be iterated over.
+A _range_ is a collection type that specifies the two endpoints of a range of items. The first and last
+values are components. Integer ranges may be iterated over.
 ```
-..    -- all integers
-0..   -- whole numbers
-..-1  -- negative integers
-1..25
-"A".."F"
-$red..$green
-<1962>..<2022>  -- sixty years
+[..]     -- all reals
+[<..<]   -- all integers
+[0..<]   -- whole numbers
+[<..-1]  -- negative integers
+[1..size]
+["A".."F"]
+[$red..$green]
+[<1962>..<2022>]  -- sixty years
 ```
 
-the message or function associated with the procedure is processed.
 To view the language syntax for a range click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#components).
 

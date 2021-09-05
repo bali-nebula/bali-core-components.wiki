@@ -90,7 +90,7 @@ sed -i '' '/^[a-z]*Clause/d' ${words}
 sed -i '' '/^source/d' ${words}
 
 # extract the names of the classes
-for directory in "abstractions" "collections" "composites" ; do
+for directory in "abstractions" "trees" "collections" "strings" "elements"; do
     ls ${project}/src/${directory}/[A-Z][a-zA-Z0-9]*.js | cut -f7 -d/ | cut -f1 -d\. | awk '{print tolower($0)}' >> ${words}
 done
 

@@ -23,12 +23,12 @@ to buy the digital tokens that are used to pay for processing time and resources
 
 ### Ancestry
 The _ancestry_ of a component is the list of type names from which the component inherits its functionality. The
-matriarch of all components is the `/bali/abstractions/Component` type.
+matriarch of all components is the `/nebula/abstractions/Component` type.
 ```
 [
-    /bali/abstractions/Component
-    /bali/abstractions/Collection
-    /bali/collections/Set
+    /nebula/abstractions/Component
+    /nebula/abstractions/Collection
+    /nebula/collections/Set
 ]  -- the ancestry for the set [1, 2, 3, 4, 5]
 ```
 
@@ -119,7 +119,7 @@ A _catalog_ is a collection type that maintains a sequence of associations betwe
 associated component values. The associations within each catalog may be sorted or reordered.
 ```
 [
-    $type: /bali/elements/Probability/v1($granularity: $boolean)
+    $type: /nebula/elements/Probability/v1($granularity: $boolean)
     $visibility: $private
     $default: false
 ]
@@ -152,7 +152,7 @@ messed with either intentionally or accidentally.
         4N4VC1SWN3VWWX3QDH0AJD1MNQ7MNPK7VX0RHLLV376B5RZML0Q7Z05SAR11
         2PJFZXMX5JSTZ9R5XRHRQMXG95BRWTB74LYXTAXT1P8
     '
-]($type: /bali/notary/Citation/v1)
+]($type: /nebula/notary/Citation/v1)
 ```
 
 ### Class
@@ -310,7 +310,7 @@ The _existence_ enumeration defines the whether or not a type may be instantiate
  * `$abstract`: an abstract type **cannot** be instantiated
  * `$concrete`: a concrete type **can** be instantiated
 
-Each type has an `$existence` parameter that is chosen from the `/bali/enumerations/Existence` enumeration. The
+Each type has an `$existence` parameter that is chosen from the `/nebula/enumerations/Existence` enumeration. The
 default value for this parameter is `$concrete`.
 
 ### Expression
@@ -518,7 +518,7 @@ A _parameter_ is an association that qualifies the state of the component to whi
 are shown within parentheses as a catalog appended to the component.
 ```
 125($units: $meters)
-/bali/elements/Probability/v1($granularity: $boolean)
+/nebula/elements/Probability/v1($granularity: $boolean)
 <2017-12-30T13:38:35.726>($country: "Spain", $region: "Catalonia", $city: "Barcelona")
 [
     $tag: #MQRJJP53FWSD1JRYTSLDBC4369F8TD3V
@@ -533,8 +533,8 @@ To view the type definition for a parameter click [here](docs/images/Aspects.jpg
 
 ### Parent
 The _parent_ attribute of a type specifies another type from which the type inherits attributes and behavior.
-If no parent attribute is specified the `/bali/abstractions/Component/v1` type is the default type. Note, the
-`/bali/abstractions/Component/v1` type has **no** parent type since it is the root of the type hierarchy.
+If no parent attribute is specified the `/nebula/abstractions/Component/v1` type is the default type. Note, the
+`/nebula/abstractions/Component/v1` type has **no** parent type since it is the root of the type hierarchy.
 To view the type definition containing the parent attribute click [here](docs/images/Types.jpg).
 
 ### Parser
@@ -593,7 +593,7 @@ the queue are removed in the order in which they were added (first in first out)
     $beta
     $gamma
     $delta
-]($type: /bali/collections/Queue/v1)
+]($type: /nebula/collections/Queue/v1)
 ```
 
 The Bali Document Notation™ for a queue looks like a list but is parameterized with an explicit type.
@@ -688,7 +688,7 @@ The items in the set are maintained in their "natural" order regardless of the o
     $beta
     $delta
     $gamma
-]($type: /bali/collections/Set/v1)
+]($type: /nebula/collections/Set/v1)
 ```
 
 The Bali Document Notation™ for a set looks like a list but is parameterized with an explicit type.
@@ -745,7 +745,7 @@ stack of plates.
     $gamma
     $beta
     $alpha
-]($type: /bali/collections/Stack/v1)
+]($type: /nebula/collections/Stack/v1)
 ```
 
 The Bali Document Notation™ for a queue looks like a list but is parameterized with an explicit type.

@@ -30,7 +30,7 @@ access
 encoding
 EOF
 
-# add the helper components
+# add the agent components
 cat << EOF >> ${words}
 iterator
 formatter
@@ -78,6 +78,7 @@ option
 slot
 result
 response
+exception
 EOF
 
 project=../../source/js-bali-component-framework

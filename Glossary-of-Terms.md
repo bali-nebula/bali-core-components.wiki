@@ -194,11 +194,6 @@ To view the language syntax for a comment click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements) and
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#tokens).
 
-### Comparable
-Two components whose type implements the _comparable_ function library can be compared with each another in
-various ways. This is useful when ordering components during the sorting process.
-To view the functions defined by the comparable library click [here](docs/images/Libraries.jpg).
-
 ### Comparator
 A _comparator_ is an instance of a utility class that compares two components using a specific comparison
 algorithm. The default algorithm enforces a "natural" ordering based on dictionary order of strings and
@@ -317,11 +312,6 @@ The _existence_ enumeration defines the whether or not a type may be instantiate
 
 Each type has an `$existence` parameter that is chosen from the `/bali/enumerations/Existence` enumeration. The
 default value for this parameter is `$concrete`.
-
-### Exportable
-A component whose type implements the _exportable_ function library can be exported in various formats including
-Bali Document Notation™ (BDN) and hypertext markup language (HTML).
-To view the functions defined by the exportable library click [here](docs/images/Libraries.jpg).
 
 ### Expression
 An _expression_ is part of a statement that results in a value that is used by the Bali Virtual Machine™ when
@@ -734,6 +724,11 @@ A component whose type implements the _sortable_ interface is a sequence whose i
 either the default "natural" ordering or using a custom comparable.
 To view the messages supported by the sortable interface click [here](docs/images/Interfaces.jpg).
 
+### Sorter
+A _sorter_ is an instance of a utility class that is able to sort a component that implements the
+ _sortable_ interface.
+To view the type definition for a sorter click [here](docs/images/Agents.jpg).
+
 ### SSM
 A _software security module_ (SSM) is a software-based secure module that is used for testing instead of a
 hardware security module (HSM). A SSM is not secure and should only be used for testing purposes.
@@ -770,10 +765,6 @@ The _string_ abstraction defines the library and interface that all concrete str
 It also provides the method implementations that are invariant across all string classes. The messages
 defined in the interface focus on the access to the characters and numbers that make up the strings.
 To view the type definition for a string click [here](docs/images/Elements.jpg).
-
-### Structural
-A component whose type implements the _structural_ interface is constructed of other components.
-To view the messages supported by the structural interface click [here](docs/images/Interfaces.jpg).
 
 ### Structure
 A _structure_ is a type which can be **explicitly** instantiated.  It defines the attributes and events

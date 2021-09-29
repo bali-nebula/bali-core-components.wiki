@@ -19,7 +19,6 @@ class
 code
 collection
 comment
-comparable
 comparator
 component
 composite
@@ -38,7 +37,6 @@ enumeration
 event
 exception
 existence
-exportable
 expression
 formatter
 function
@@ -91,11 +89,11 @@ set
 signature
 slot
 sortable
+sorter
 ssm
 stack
 statement
 string
-structural
 structure
 symbol
 tag

@@ -558,6 +558,10 @@ A _permission_ is an attribute within a permissions document that specifies whic
 update a specified document. Each document that is maintained by the Bali Nebula™ has an associated
 permissions document.
 
+### Polarized
+A component whose type implements the _polarized_ interface may have negative values.
+To view the messages supported by the polarized interface click [here](docs/images/Interfaces.jpg).
+
 ### Primitive
 A _primitive_ is a type which can only be **implicitly** instantiated from a literal Bali Document Notation™
 source string or as the result of an intrinsic function call.  A primitive type defines the libraries,
@@ -633,10 +637,6 @@ set to the result of the evaluation.
 
 To view the language syntax for a recipient click
 [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki/Document-Notation#statements).
-
-### Reflective
-A component whose type implements the _reflective_ interface is able to look at its own type information.
-To view the messages supported by the reflective interface click [here](docs/images/Interfaces.jpg).
 
 ### Resource
 A _resource_ is an elemental component representing a [universal resource identifier](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) (URI). A resource consists of the following parts:

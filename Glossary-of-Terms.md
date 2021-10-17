@@ -2,7 +2,7 @@
  * [`A - C`](#Abstraction)
  * [`D - H`](#Discrete)
  * [`I - N`](#Imaginary)
- * [`O - R`](#Option)
+ * [`O - R`](#Operation)
  * [`S - Z`](#Scalable)
 
 ### Abstraction
@@ -406,8 +406,8 @@ A component whose type implements the _logical_ function library supports boolea
 To view the functions defined by the logical library click [here](docs/images/Libraries.jpg).
 
 ### Message
-Each _message_ is an aspect of a type defining the parameters that may be passed with the message to an instance
-of the type. Each message has a unique symbol identifying the message.
+A _message_ is an aspect that captures the symbol and argument values that are being passed to an instance
+of a type. A received message causes the operation or function with the same symbol to be executed.
 To view the type definition for a message click [here](docs/images/Aspects.jpg).
 
 ### Method
@@ -493,6 +493,11 @@ To view the language syntax for a number click
 A component whose type implements the _numerical_ function library extends the set of scalable
 functions to include conjugation, multiplication, division, and exponentiation.
 To view the functions defined by the numerical library click [here](docs/images/Libraries.jpg).
+
+### Operation
+Each _operation_ is an aspect of a type defining the parameters that may be passed with a message to an instance
+of the type. Each operation has a unique symbol identifying the message.
+To view the type definition for an operation click [here](docs/images/Aspects.jpg).
 
 ### Option
 An _option_ is an expression in a control statement that evaluates to a pattern that is used to determine

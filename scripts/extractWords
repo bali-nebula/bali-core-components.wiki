@@ -21,6 +21,7 @@ event
 parameter
 message
 method
+operation
 handler
 function
 attribute

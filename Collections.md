@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
+<img src="https://craterdog.com/images/CraterDog.png" width="50%">
 
 ### Collections
 Collections contain zero or more items, each of which is also a component.  Items can be added and

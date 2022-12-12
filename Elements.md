@@ -7,7 +7,7 @@ operate on one or more elements to produce a new element.
 
 The following UML class diagram shows a high-level view of the elemental component types.
 
-![Elements](docs/images/Elements.jpg)
+![Elements](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Elements.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.
 

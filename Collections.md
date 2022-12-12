@@ -8,7 +8,7 @@ it.
 
 The following UML class diagram shows a high-level view of the collection types.
 
-![Collections](docs/images/Collections.jpg)
+![Collections](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Collections.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.
 

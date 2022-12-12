@@ -4,5 +4,5 @@
 The following UML class diagram shows a high-level view of the component types that are used to construct
 parse trees.
 
-![Trees](docs/images/Trees.jpg)
+![Trees](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Trees.jpg)
 

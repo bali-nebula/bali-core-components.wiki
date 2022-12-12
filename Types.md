@@ -3,5 +3,5 @@
 ### Types
 The following UML class diagram shows a high-level view of the meta types.
 
-![Types](docs/images/Types.jpg)
+![Types](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Types.jpg)
 

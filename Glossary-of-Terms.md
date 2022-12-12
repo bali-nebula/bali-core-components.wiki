@@ -8,14 +8,16 @@
 ### Abstraction
 An _abstraction_ is an abstract class which cannot be instantiated. An abstraction defines the messages and
 functions that must be implemented by all concrete subclasses of the abstract class.
-To view the type definition for an abstraction click [here](docs/images/Types.jpg).
+To view the type definition for an abstraction click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Types.jpg).
 
 ### Access
 The _access_ enumeration defines the three possible restrictions on how a variable may be accessed:
  * `$readOnly`: the variable can only be read and not updated
  * `$readWrite`: the variable can be read and updated
  * `$writeOnly`: the variable can only be written but not read (useful for passwords).
-To view the type definition for the access enumeration click [here](docs/images/Aspects.jpg).
+To view the type definition for the access enumeration click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Aspects.jpg).
 
 ### Account
 An _account_ is setup for each user of the Bali Nebula™. Each account is tied to a PayPal™ account that is used
@@ -51,7 +53,8 @@ that message.
 ### Aspect
 An _aspect_ is a component that has meaning within the definition of a type. Each aspect has a `$description`
 attribute that describes the role that the aspect plays for components of that type.
-To view the type definition for an aspect click [here](docs/images/Aspects.jpg).
+To view the type definition for an aspect click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Aspects.jpg).
 
 ### Association
 An _association_ is a primitive type that pairs an elemental key with an associated component value. Associations
@@ -75,7 +78,8 @@ customer[27, $name]
 
 To view the language syntax for an attribute click
 [here](https://github.com/craterdog-bali/bali-nebula/wiki/Language-Specification#procedures).
-To view the type definition for an attribute click [here](docs/images/Aspects.jpg).
+To view the type definition for an attribute click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Aspects.jpg).
 
 ### Bag
 A _bag_ is a shared collection of messages residing in the Bali Nebula™. Each bag is used to exchange
@@ -136,7 +140,8 @@ notary's private key.
 ### Chainable
 Two components whose type implements the _chainable_ function library can be concatenated together.  The
 result is another chainable component of the same type.
-To view the functions defined by the chainable library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the chainable library click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Libraries.jpg).
 
 ### Citation
 A _citation_ is a document that is used to cite another document by specifying its unique identifier tag, its
@@ -160,7 +165,8 @@ A _class_ is a type which can be **explicitly** instantiated and combines the as
 type and the structure type. It defines the libraries, interfaces, functions, messages, methods, attributes,
 and generated events that an instance of the class supports. It also defines event handlers for the types of
 events that instances of the class are interested in.
-To view the type definition for a class click [here](docs/images/Types.jpg).
+To view the type definition for a class click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Types.jpg).
 
 ### Code
 _Code_ is a tree structure containing the list of statements that define what the Bali Virtual Machine™ should
@@ -209,7 +215,8 @@ To view the language syntax for a component click
 
 ### Composite
 A _composite_ type implements the structural interface and consists of attributes made of other components.
-To view the type definition for a composite click [here](docs/images/Composites.jpg).
+To view the type definition for a composite click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Composites.jpg).
 
 ### Condition
 A _condition_ is an expression in a control statement that determines which code block will be executed.
@@ -221,7 +228,8 @@ To view the language syntax for a condition within a control statement click
 ### Continuous
 A component whose type implements the _continuous_ function library has a value which can be converted into a
 real number value.
-To view the functions defined by the continuous library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the continuous library click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Libraries.jpg).
 
 ### Contract
 A _contract_ is a digitally signed document that is stored in the Bali Nebula™. It is a binding contract with
@@ -244,7 +252,8 @@ To view the language syntax for the criteria within a control statement click
 ### Discrete
 A component whose type implements the _discrete_ function library has a value which can be converted into a
 integer number value. This is useful when specifying sizes, indices, counters, etc.
-To view the functions defined by the discrete library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the discrete library click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Libraries.jpg).
 
 ### Document
 A _document_ is a component (generally a catalog) that can be stored in the Bali Nebula™ as a POSIX compliant
@@ -285,7 +294,8 @@ The _encoding_ enumeration defines the possible encodings for a binary element:
 An _enumeration_ is an enumerated type with predefined instances of that type. Each instance is a symbol
 element. An attribute with an enumerated type may only be assigned the value of one of the instances of that
 enumerated type.
-To view the type definition for an enumeration click [here](docs/images/Types.jpg).
+To view the type definition for an enumeration click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Types.jpg).
 
 ### Event
 An _event_ is an aspect of a type whose instances are catalogs that define the types of events that can be
@@ -295,7 +305,8 @@ event types that it is interested in. When an event of a matching type is publis
 automatically notifies all instances of types that are interested in that event type by sending a
 notification message with the matching event as an argument to each instance. The matching event handler
 is then executed for each instance.
-To view the type definition for an event click [here](docs/images/Aspects.jpg).
+To view the type definition for an event click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Aspects.jpg).
 
 ### Exception
 An _exception_ is a catalog that captures the attributes associated with an error condition. When something
@@ -332,14 +343,16 @@ later(yesterday, ~P1W)
 
 To view the language syntax for a function within an expression click
 [here](https://github.com/craterdog-bali/bali-nebula/wiki/Language-Specification#expressions).
-To view the type definition for a function click [here](docs/images/Aspects.jpg).
+To view the type definition for a function click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Aspects.jpg).
 
 ### Handler
 A _handler_ defines the code that should be automatically executed by the Bali Virtual Machine™ when something
 of interest occurs. An exception handler is a code block that is executed when an exception matching the handler
 criteria is thrown. An event handler is a procedure containing code that is executed when an event of interest
 was published by another process. Handlers are defined as part of a type definition.
-To view the type definition for an event handler click [here](docs/images/Aspects.jpg).
+To view the type definition for an event handler click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Aspects.jpg).
 
 ### HSM
 A _hardware security module_ (HSM) is a physically separate and secure module that is used for performing
@@ -367,12 +380,14 @@ An _interface_ is a document that defines a set of messages that one or more typ
 the types of events that may be published by instances of those types. For each message the interface
 defines the symbol for the message and the parameters that are expected to be passed with each instance
 of the message.
-To view the type definition for an interface click [here](docs/images/Types.jpg).
+To view the type definition for an interface click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Types.jpg).
 
 ### Iterator
 An _iterator_ is a component that can be used to iterate through a sequence of items. The iterator is not
 allowed to modify the sequence over which it is iterating.
-To view the type definition for the iterator abstract type click [here](docs/images/Components.jpg).
+To view the type definition for the iterator abstract type click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Components.jpg).
 
 ### Key
 A _key_ is an element that is part of an association. It is associated with a value that can be any component.
@@ -382,7 +397,8 @@ The key is often used to lookup the associated value in a catalog.
 A _library_ is a document that defines a set of functions that one or more types support.  For each function
 the library defines the symbol for the function and the parameters that are expected to be passed on each
 call to the function.
-To view the type definition for a library click [here](docs/images/Types.jpg).
+To view the type definition for a library click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Types.jpg).
 
 ### List
 A _list_ is a collection type that maintains a sequence of items, each item being a component.
@@ -402,17 +418,20 @@ To view the language syntax for a list click
 
 ### Logical
 A component whose type implements the _logical_ function library supports boolean logic.
-To view the functions defined by the logical library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the logical library click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Libraries.jpg).
 
 ### Message
 A _message_ is an aspect that captures the symbol and argument values that are being passed to an instance
 of a type. A received message causes the operation or function with the same symbol to be executed.
-To view the type definition for a message click [here](docs/images/Aspects.jpg).
+To view the type definition for a message click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Aspects.jpg).
 
 ### Method
 Each _method_ is an aspect of a type defining the procedure that should be executed when an instance of the
 type receives the message associated with the method.
-To view the type definition for a method click [here](docs/images/Aspects.jpg).
+To view the type definition for a method click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Aspects.jpg).
 
 ### Moment
 A _moment_ is an elemental component representing a moment in time at a specific location in the world.
@@ -454,7 +473,8 @@ To view the language syntax for a narrative click
 ### Node
 A _node_ is a part of a tree structure that is used to represent the code to be executed by the
 Bali Virtual Machine™.
-To view the type definition for a node click [here](docs/images/Composites.jpg).
+To view the type definition for a node click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Composites.jpg).
 
 ### Notary
 A _notary_ is used to digitally sign (notarize) a document in a way that can easily be validated at a
@@ -491,12 +511,14 @@ To view the language syntax for a number click
 ### Numerical
 A component whose type implements the _numerical_ function library extends the set of scalable
 functions to include conjugation, multiplication, division, and exponentiation.
-To view the functions defined by the numerical library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the numerical library click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Libraries.jpg).
 
 ### Operation
 Each _operation_ is an aspect of a type defining the parameters that may be passed with a message to an instance
 of the type. Each operation has a unique symbol identifying the message.
-To view the type definition for an operation click [here](docs/images/Aspects.jpg).
+To view the type definition for an operation click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Aspects.jpg).
 
 ### Option
 An _option_ is an expression in a control statement that evaluates to a pattern that is used to determine
@@ -533,13 +555,15 @@ are shown within parentheses as a catalog appended to the component.
 
 To view the language syntax for a catalog of parameters click
 [here](https://github.com/craterdog-bali/bali-nebula/wiki/Language-Specification#components).
-To view the type definition for a parameter click [here](docs/images/Aspects.jpg).
+To view the type definition for a parameter click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Aspects.jpg).
 
 ### Parent
 The _parent_ attribute of a type specifies another type from which the type inherits attributes and behavior.
 If no parent attribute is specified the `/nebula/abstractions/Component/v1` type is the default type. Note, the
 `/nebula/abstractions/Component/v1` type has **no** parent type since it is the root of the type hierarchy.
-To view the type definition containing the parent attribute click [here](docs/images/Types.jpg).
+To view the type definition containing the parent attribute click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Types.jpg).
 
 ### Parser
 A _parser_ is an instance of a utility class that parses a text document and returns the corresponding
@@ -564,14 +588,16 @@ permissions document.
 
 ### Polarized
 A component whose type implements the _polarized_ interface may have negative values.
-To view the messages supported by the polarized interface click [here](docs/images/Interfaces.jpg).
+To view the messages supported by the polarized interface click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Interfaces.jpg).
 
 ### Primitive
 A _primitive_ is a type which can only be **implicitly** instantiated from a literal Bali Document Notation™
 source string or as the result of an intrinsic function call.  A primitive type defines the libraries,
 interfaces, functions, messages and methods implementing the messages that an instance of the primitive type
 supports.
-To view the type definition for a primitive click [here](docs/images/Types.jpg).
+To view the type definition for a primitive click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Types.jpg).
 
 ### Probability
 A _probability_ is an elemental component representing the probability of some event. The values are in the
@@ -605,7 +631,8 @@ the queue are removed in the order in which they were added (first in first out)
 ```
 
 The Bali Document Notation™ for a queue looks like a list but is parameterized with an explicit type.
-To view the type definition for a queue click [here](docs/images/Collections.jpg).
+To view the type definition for a queue click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Collections.jpg).
 
 ### Quote
 A _quoted string_ is a string component representing a string of characters on a single line delimited
@@ -619,7 +646,8 @@ To view the language syntax for a quoted string click
 ### Radial
 A component whose type implements the _radial_ library functions supports the standard trigonometric
 operations.
-To view the messages supported by the radial library click [here](docs/images/Libraries.jpg).
+To view the messages supported by the radial library click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Libraries.jpg).
 
 ### Range
 A _range_ is a collection type that specifies the two endpoints of a range of items. The first and last
@@ -679,7 +707,8 @@ document ties one or more documents to a role.
 ### Scalable
 A component whose type implements the _scalable_ function library supports a limited set of numerical
 functions including inversion, addition, subtraction, and multiplication by a factor.
-To view the functions defined by the scalable library click [here](docs/images/Libraries.jpg).
+To view the functions defined by the scalable library click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Libraries.jpg).
 
 ### Sequence
 A _sequence_ is an ordered collection of components contained within a document. Each sequence of components
@@ -690,7 +719,8 @@ To view the language syntax for a sequence click
 ### Sequential
 A component whose type implements the _sequential_ interface consists of a sequence of items that have a
 consistent, though possibly random, order.
-To view the messages supported by the sequential interface click [here](docs/images/Interfaces.jpg).
+To view the messages supported by the sequential interface click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Interfaces.jpg).
 
 ### Set
 A _set_ is an ordered collection type that maintains a sequence of items, each item being a unique component.
@@ -705,7 +735,8 @@ The items in the set are maintained in their "natural" order regardless of the o
 ```
 
 The Bali Document Notation™ for a set looks like a list but is parameterized with an explicit type.
-To view the type definition for a set click [here](docs/images/Collections.jpg).
+To view the type definition for a set click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Collections.jpg).
 
 ### Signature
 A _digital signature_ is a binary string that is added to a contract when an account is notarizing a document.
@@ -730,17 +761,20 @@ in a slot between items so that it can retrieve either the previous item (before
  slot 0     slot 1     slot 2     slot 3       slot N
 ```
 
-To view the type definition for an iterator click [here](docs/images/Components.jpg).
+To view the type definition for an iterator click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Components.jpg).
 
 ### Sortable
 A component whose type implements the _sortable_ interface is a sequence whose items may be sorted using
 either the default "natural" ordering or using a custom comparable.
-To view the messages supported by the sortable interface click [here](docs/images/Interfaces.jpg).
+To view the messages supported by the sortable interface click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Interfaces.jpg).
 
 ### Sorter
 A _sorter_ is an instance of a utility class that is able to sort a component that implements the
  _sortable_ interface.
-To view the type definition for a sorter click [here](docs/images/Agents.jpg).
+To view the type definition for a sorter click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Agents.jpg).
 
 ### SSM
 A _software security module_ (SSM) is a software-based secure module that is used for testing instead of a
@@ -762,7 +796,8 @@ stack of plates.
 ```
 
 The Bali Document Notation™ for a queue looks like a list but is parameterized with an explicit type.
-To view the type definition for a queue click [here](docs/images/Collections.jpg).
+To view the type definition for a queue click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Collections.jpg).
 
 ### Statement
 A _statement_ is a generally a tree structure containing a main clause and an optional exception handler
@@ -777,13 +812,15 @@ To view the language syntax for a statement click
 The _string_ abstraction defines the library and interface that all concrete string classes support.
 It also provides the method implementations that are invariant across all string classes. The messages
 defined in the interface focus on the access to the characters and numbers that make up the strings.
-To view the type definition for a string click [here](docs/images/Elements.jpg).
+To view the type definition for a string click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Elements.jpg).
 
 ### Structure
 A _structure_ is a type which can be **explicitly** instantiated.  It defines the attributes and events
 that an instance of the structure supports. It also defines event handlers for the types of events that
 instances of the structure are interested in.
-To view the type definition for a structure click [here](docs/images/Types.jpg).
+To view the type definition for a structure click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Types.jpg).
 
 ### Symbol
 A _symbol_ is an elemental component representing a symbol for a variable, function, message, etc.
@@ -819,7 +856,8 @@ Bali Nebula™.
 ### Type
 A _type_ is the abstract parent type of all enumerations, libraries, interfaces, primitives, structures
 and classes.  It defines the attributes that all type definitions have in common.
-To view the type definition for all these types click [here](docs/images/Types.jpg).
+To view the type definition for all these types click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Types.jpg).
 
 ### Value
 A _value_ is an element, range, sequence or procedure. A parameterized value is the definition of a component.
@@ -849,11 +887,13 @@ To view the language syntax for a version string click
 The _visibility_ enumeration defines the whether or not an aspect of a type is publicly visible:
  * `$private`: the aspect **is not** visible outside the type definition
  * `$public`: the aspect **is** visible outside the type definition
-To view the type definition for the visibility enumeration click [here](docs/images/Aspects.jpg).
+To view the type definition for the visibility enumeration click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Aspects.jpg).
 
 ### Visitor
-A _visitor is a component that can be used to visit each item in a composite structure performing some
+A _visitor_ is a component that can be used to visit each item in a composite structure performing some
 type specific task on each item. This approach separates the tasks from the composite structure following
 the [visitor design pattern](https://en.wikipedia.org/wiki/Visitor_pattern).
-To view the type definition for the visitor abstract type click [here](docs/images/Components.jpg).
+To view the type definition for the visitor abstract type click
+[here](https://raw.githubusercontent.com/wiki/bali-nebula/bali-core-components/docs/images/Components.jpg).
 

@@ -223,7 +223,7 @@
 											"top": 105,
 											"width": 311,
 											"height": 13,
-											"text": "+getParameters(): Associative(Symbol, Component)",
+											"text": "+getArguments(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										}
 									],
@@ -3630,7 +3630,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGbTPgIHLWSgOE="
 							},
-							"name": "getParameters",
+							"name": "getArguments",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -4168,7 +4168,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGbUpgg06PLUik="
 							},
-							"name": "arguments",
+							"name": "parameters",
 							"type": "Catalog(Parameter)"
 						},
 						{
@@ -4779,7 +4779,7 @@
 											"top": 105,
 											"width": 311,
 											"height": 13,
-											"text": "+getParameters(): Associative(Symbol, Component)",
+											"text": "+getArguments(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										}
 									],
@@ -5790,7 +5790,7 @@
 											"top": 373,
 											"width": 269,
 											"height": 13,
-											"text": "+arguments: Catalog(Parameter)",
+											"text": "+parameters: Catalog(Parameter)",
 											"horizontalAlignment": 0
 										},
 										{

@@ -4211,7 +4211,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGbVr6iTBeePr8="
 									},
-									"name": "arguments",
+									"name": "parameters",
 									"type": ""
 								},
 								{
@@ -5845,7 +5845,7 @@
 											"width": 269,
 											"height": 13,
 											"underline": true,
-											"text": "+Signature(arguments, result): Signature",
+											"text": "+Signature(parameters, result): Signature",
 											"horizontalAlignment": 0
 										}
 									],

@@ -2044,7 +2044,7 @@
 											"top": 586,
 											"width": 311,
 											"height": 13,
-											"text": "methods: Catalog(Method)",
+											"text": "actions: Catalog(Action)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -2062,7 +2062,7 @@
 											"top": 601,
 											"width": 311,
 											"height": 13,
-											"text": "handlers: Catalog(Name, Method) = [:]",
+											"text": "handlers: Catalog(Name, Action) = [:]",
 											"horizontalAlignment": 0
 										},
 										{
@@ -2153,7 +2153,7 @@
 											"width": 311,
 											"height": 13,
 											"underline": true,
-											"text": "Implementation(class, methods): Implementation",
+											"text": "Implementation(class, actions): Implementation",
 											"horizontalAlignment": 0
 										}
 									],
@@ -3559,8 +3559,8 @@
 							"_parent": {
 								"$ref": "AAAAAAGbUQJ0/OyVceQ="
 							},
-							"name": "methods",
-							"type": "Catalog(Method)"
+							"name": "actions",
+							"type": "Catalog(Action)"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -3569,7 +3569,7 @@
 								"$ref": "AAAAAAGbUQJ0/OyVceQ="
 							},
 							"name": "handlers",
-							"type": "Catalog(Name, Method)",
+							"type": "Catalog(Name, Action)",
 							"defaultValue": "[:]"
 						},
 						{
@@ -3639,7 +3639,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGbUQJ0/uyeD6I="
 									},
-									"name": "methods",
+									"name": "actions",
 									"type": ""
 								}
 							]
@@ -4297,9 +4297,9 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
-											"left": 120.9853515625,
+											"left": 120.50927734375,
 											"top": 325,
-											"width": 154.2607421875,
+											"width": 154.73681640625,
 											"height": 13,
 											"text": "visibility: Visibility = $public",
 											"horizontalAlignment": 0
@@ -4307,9 +4307,9 @@
 									],
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 115.9853515625,
+									"left": 115.50927734375,
 									"top": 320,
-									"width": 164.2607421875,
+									"width": 164.73681640625,
 									"height": 23
 								}
 							],
@@ -4581,9 +4581,9 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
-											"left": 416.7392578125,
+											"left": 416.26318359375,
 											"top": 325,
-											"width": 154.2607421875,
+											"width": 154.73681640625,
 											"height": 13,
 											"text": "visibility: Visibility = $public",
 											"horizontalAlignment": 0
@@ -4591,9 +4591,9 @@
 									],
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 411.7392578125,
+									"left": 411.26318359375,
 									"top": 320,
-									"width": 164.2607421875,
+									"width": 164.73681640625,
 									"height": 23
 								}
 							],
@@ -5094,9 +5094,9 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
-											"left": 744.7392578125,
+											"left": 744.26318359375,
 											"top": 325,
-											"width": 154.2607421875,
+											"width": 154.73681640625,
 											"height": 13,
 											"text": "visibility: Visibility = $public",
 											"horizontalAlignment": 0
@@ -5104,9 +5104,9 @@
 									],
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 739.7392578125,
+									"left": 739.26318359375,
 									"top": 320,
-									"width": 164.2607421875,
+									"width": 164.73681640625,
 									"height": 23
 								}
 							],
@@ -5180,7 +5180,7 @@
 											"top": 508,
 											"width": 295,
 											"height": 13,
-											"text": "Method"
+											"text": "Action"
 										},
 										{
 											"_type": "LabelView",
@@ -5419,7 +5419,7 @@
 											"width": 295,
 											"height": 13,
 											"underline": true,
-											"text": "Method(procedure): Method",
+											"text": "Action(procedure): Action",
 											"horizontalAlignment": 0
 										}
 									],
@@ -7165,7 +7165,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Method",
+					"name": "Action",
 					"ownedElements": [
 						{
 							"_type": "UMLGeneralization",
@@ -7274,7 +7274,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGbUpkH1qPaqhc="
 							},
-							"name": "Method",
+							"name": "Action",
 							"isStatic": true,
 							"parameters": [
 								{
@@ -54965,6 +54965,87 @@
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Expression",
+					"stereotype": "Structure"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbgO+GDh422yQ=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Complement",
+					"stereotype": "Structure"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbgO/9yB47qb0=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Function",
+					"stereotype": "Structure"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbgPAs3B5AnbI=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Inversion",
+					"stereotype": "Structure"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbgPBjtR5FEIg=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Magnitude",
+					"stereotype": "Structure"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbgQrFNR5QGjQ=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Method",
+					"stereotype": "Structure"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbgQsjEB5Vios=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Precedence",
+					"stereotype": "Structure"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbgQthfR5aoT4=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Predicate",
+					"stereotype": "Structure"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbgQuVmR5fyuw=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Referent",
+					"stereotype": "Structure"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbgQvtLx5kt4c=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Subcomponent",
 					"stereotype": "Structure"
 				}
 			]

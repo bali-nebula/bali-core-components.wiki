@@ -54721,7 +54721,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "Procedure",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54730,7 +54730,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "AcceptClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54739,7 +54739,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "AssignClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54748,7 +54748,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "BreakClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54757,7 +54757,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "CheckoutClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54766,7 +54766,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "ContinueClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54775,7 +54775,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "DefineClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54784,7 +54784,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "DiscardClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54793,7 +54793,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "IfClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54802,7 +54802,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "InspectClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54811,7 +54811,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "InvokeClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54820,7 +54820,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "MatchingClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54829,7 +54829,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "NotarizeClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54838,7 +54838,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "OnClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54847,7 +54847,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "PublishClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54856,7 +54856,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "ReceiveClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54865,7 +54865,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "RejectClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54874,7 +54874,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "RetrieveClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54883,7 +54883,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "ReturnClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54892,7 +54892,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "SaveClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54901,7 +54901,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "SelectClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54910,7 +54910,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "SendClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54919,7 +54919,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "ThrowClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54928,7 +54928,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "WhileClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54937,7 +54937,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "WithClause",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54946,7 +54946,7 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "Statement",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				}
 			]
 		},
@@ -54965,7 +54965,7 @@
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Expression",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54974,7 +54974,7 @@
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Complement",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54983,7 +54983,7 @@
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Function",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -54992,7 +54992,7 @@
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Inversion",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -55001,7 +55001,7 @@
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Magnitude",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -55010,7 +55010,7 @@
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Method",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -55019,7 +55019,7 @@
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Precedence",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -55028,7 +55028,7 @@
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Predicate",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -55037,7 +55037,7 @@
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Referent",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				},
 				{
 					"_type": "UMLClass",
@@ -55046,7 +55046,7 @@
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Subcomponent",
-					"stereotype": "Structure"
+					"stereotype": "Intrinsic"
 				}
 			]
 		}

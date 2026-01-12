@@ -241,7 +241,7 @@
 											"top": 120,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -3717,7 +3717,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGbTPgIHLWSgOE="
 							},
-							"name": "getArguments",
+							"name": "getConstraints",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -3957,7 +3957,7 @@
 											"top": 120,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -4297,9 +4297,9 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
-											"left": 120.50927734375,
+											"left": 120.9853515625,
 											"top": 325,
-											"width": 154.73681640625,
+											"width": 154.2607421875,
 											"height": 13,
 											"text": "visibility: Visibility = $public",
 											"horizontalAlignment": 0
@@ -4307,9 +4307,9 @@
 									],
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 115.50927734375,
+									"left": 115.9853515625,
 									"top": 320,
-									"width": 164.73681640625,
+									"width": 164.2607421875,
 									"height": 23
 								}
 							],
@@ -4581,9 +4581,9 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
-											"left": 416.26318359375,
+											"left": 416.7392578125,
 											"top": 325,
-											"width": 154.73681640625,
+											"width": 154.2607421875,
 											"height": 13,
 											"text": "visibility: Visibility = $public",
 											"horizontalAlignment": 0
@@ -4591,9 +4591,9 @@
 									],
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 411.26318359375,
+									"left": 411.7392578125,
 									"top": 320,
-									"width": 164.73681640625,
+									"width": 164.2607421875,
 									"height": 23
 								}
 							],
@@ -5094,9 +5094,9 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
-											"left": 744.26318359375,
+											"left": 744.7392578125,
 											"top": 325,
-											"width": 154.73681640625,
+											"width": 154.2607421875,
 											"height": 13,
 											"text": "visibility: Visibility = $public",
 											"horizontalAlignment": 0
@@ -5104,9 +5104,9 @@
 									],
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 739.26318359375,
+									"left": 739.7392578125,
 									"top": 320,
-									"width": 164.73681640625,
+									"width": 164.2607421875,
 									"height": 23
 								}
 							],
@@ -8768,7 +8768,7 @@
 											"top": 120,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -13090,7 +13090,7 @@
 											"top": 120,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -17092,7 +17092,7 @@
 											"top": 120,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -20904,7 +20904,7 @@
 											"top": 120,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -25200,7 +25200,7 @@
 											"top": 176,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -29617,7 +29617,7 @@
 											"top": 176,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -33552,7 +33552,7 @@
 											"top": 120,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -38317,7 +38317,7 @@
 											"top": 120,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -44481,7 +44481,7 @@
 											"top": 120,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -49083,7 +49083,7 @@
 											"top": 120,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -52519,7 +52519,7 @@
 											"top": 120,
 											"width": 311,
 											"height": 13,
-											"text": "getArguments(): Associative(Symbol, Component)",
+											"text": "getConstraints(): Associative(Symbol, Component)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -54730,7 +54730,51 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "AcceptClause",
-					"stereotype": "Intrinsic"
+					"stereotype": "Intrinsic",
+					"operations": [
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGbpRvXoaSeIps=",
+							"_parent": {
+								"$ref": "AAAAAAGbfwZyHNxg6hY="
+							},
+							"name": "getMessage",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGbpRvXoaSfsFs=",
+									"_parent": {
+										"$ref": "AAAAAAGbpRvXoaSeIps="
+									},
+									"type": {
+										"$ref": "AAAAAAGbfv5ZlNxS+dg="
+									},
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGbpRyKYKSn9Go=",
+							"_parent": {
+								"$ref": "AAAAAAGbfwZyHNxg6hY="
+							},
+							"name": "getBag",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGbpRyKYKSooiQ=",
+									"_parent": {
+										"$ref": "AAAAAAGbpRyKYKSn9Go="
+									},
+									"type": {
+										"$ref": "AAAAAAGbfv5ZlNxS+dg="
+									},
+									"direction": "return"
+								}
+							]
+						}
+					]
 				},
 				{
 					"_type": "UMLClass",
@@ -54739,7 +54783,72 @@
 						"$ref": "AAAAAAGbfvlPH9xC7oA="
 					},
 					"name": "AssignClause",
-					"stereotype": "Intrinsic"
+					"stereotype": "Intrinsic",
+					"operations": [
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGbpR1WCqSvxvA=",
+							"_parent": {
+								"$ref": "AAAAAAGbfwa4QtxlYOU="
+							},
+							"name": "getRecipient",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGbpR1WCqSwnO4=",
+									"_parent": {
+										"$ref": "AAAAAAGbpR1WCqSvxvA="
+									},
+									"type": {
+										"$ref": "AAAAAAGbTPgIHLWSgOE="
+									},
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGbpTiQJqVjMoc=",
+							"_parent": {
+								"$ref": "AAAAAAGbfwa4QtxlYOU="
+							},
+							"name": "getAssignment",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGbpTiQJqVkYEQ=",
+									"_parent": {
+										"$ref": "AAAAAAGbpTiQJqVjMoc="
+									},
+									"type": {
+										"$ref": "AAAAAAGbpSEpN6S6hHM="
+									},
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGbpTkPIqVsEzg=",
+							"_parent": {
+								"$ref": "AAAAAAGbfwa4QtxlYOU="
+							},
+							"name": "getExpression",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGbpTkPIqVtLt8=",
+									"_parent": {
+										"$ref": "AAAAAAGbpTkPIqVsEzg="
+									},
+									"type": {
+										"$ref": "AAAAAAGbfv5ZlNxS+dg="
+									},
+									"direction": "return"
+								}
+							]
+						}
+					]
 				},
 				{
 					"_type": "UMLClass",
@@ -54969,29 +55078,11 @@
 				},
 				{
 					"_type": "UMLClass",
-					"_id": "AAAAAAGbgO+GDh422yQ=",
-					"_parent": {
-						"$ref": "AAAAAAGbfv0rt9xNgA8="
-					},
-					"name": "Complement",
-					"stereotype": "Intrinsic"
-				},
-				{
-					"_type": "UMLClass",
 					"_id": "AAAAAAGbgO/9yB47qb0=",
 					"_parent": {
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Function",
-					"stereotype": "Intrinsic"
-				},
-				{
-					"_type": "UMLClass",
-					"_id": "AAAAAAGbgPAs3B5AnbI=",
-					"_parent": {
-						"$ref": "AAAAAAGbfv0rt9xNgA8="
-					},
-					"name": "Inversion",
 					"stereotype": "Intrinsic"
 				},
 				{
@@ -55032,20 +55123,308 @@
 				},
 				{
 					"_type": "UMLClass",
-					"_id": "AAAAAAGbgQuVmR5fyuw=",
-					"_parent": {
-						"$ref": "AAAAAAGbfv0rt9xNgA8="
-					},
-					"name": "Referent",
-					"stereotype": "Intrinsic"
-				},
-				{
-					"_type": "UMLClass",
 					"_id": "AAAAAAGbgQvtLx5kt4c=",
 					"_parent": {
 						"$ref": "AAAAAAGbfv0rt9xNgA8="
 					},
 					"name": "Subcomponent",
+					"stereotype": "Intrinsic"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbpSEpN6S6hHM=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Assignment",
+					"stereotype": "Enumeration",
+					"attributes": [
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSEpN6S7Hbs=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSEpN6S6hHM="
+							},
+							"name": "$default",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSEpN6S8/3k=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSEpN6S6hHM="
+							},
+							"name": "$assign",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSEpN6S9Rv4=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSEpN6S6hHM="
+							},
+							"name": "$add",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSKjVaTJEJ4=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSEpN6S6hHM="
+							},
+							"name": "$subtract",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSLuXaTO7/w=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSEpN6S6hHM="
+							},
+							"name": "$multiply",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSMVIKTTuzE=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSEpN6S6hHM="
+							},
+							"name": "$divide",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSNRuqTYZ6E=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSEpN6S6hHM="
+							},
+							"name": "$join",
+							"type": ""
+						}
+					],
+					"isAbstract": true
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbpSiGDqTrHyM=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Operation",
+					"stereotype": "Enumeration",
+					"attributes": [
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSiGDqTsxPo=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$equal",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSiGDqTtqIU=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$less",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSiGDqTu8/M=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$sum",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSiGDqTv6N8=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$difference",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSiGDqTw8rA=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$product",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSiGDqTxsWU=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$quotient",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSiGDqTyS1U=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$chain",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSr44aUBwzw=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$more",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSwkJ6UHZP4=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$is",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSx1MqUN2ps=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$matches",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSy1fqUSHQE=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$and",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSzaD6UX+9k=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$san",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpSz7AKUcaac=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$ior",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpS0n6qUhN8U=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$xor",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpS2bOqUmvts=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$remainder",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpS5FG6UrZoc=",
+							"_parent": {
+								"$ref": "AAAAAAGbpSiGDqTrHyM="
+							},
+							"name": "$power",
+							"type": ""
+						}
+					],
+					"isAbstract": true
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbpTUOVqVEHcc=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Modifier",
+					"stereotype": "Enumeration",
+					"attributes": [
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpTUOVqVFBDw=",
+							"_parent": {
+								"$ref": "AAAAAAGbpTUOVqVEHcc="
+							},
+							"name": "$conjugate",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpTUOVqVGFCk=",
+							"_parent": {
+								"$ref": "AAAAAAGbpTUOVqVEHcc="
+							},
+							"name": "$multiplicative",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbpTUOVqVHpkw=",
+							"_parent": {
+								"$ref": "AAAAAAGbpTUOVqVEHcc="
+							},
+							"name": "$additive",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbsn2eiyUkxzo=",
+							"_parent": {
+								"$ref": "AAAAAAGbpTUOVqVEHcc="
+							},
+							"name": "$referent",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGbsn3kmSUp+4k=",
+							"_parent": {
+								"$ref": "AAAAAAGbpTUOVqVEHcc="
+							},
+							"name": "$complement",
+							"type": ""
+						}
+					],
+					"isAbstract": true
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGbsoJC8yU0MiM=",
+					"_parent": {
+						"$ref": "AAAAAAGbfv0rt9xNgA8="
+					},
+					"name": "Refinement",
 					"stereotype": "Intrinsic"
 				}
 			]
